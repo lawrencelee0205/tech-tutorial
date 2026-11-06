@@ -1,0 +1,55 @@
+# A web Deployment + Service. Apply with:  kubectl apply -f solution/app.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hello
+  labels:
+    app: hello
+spec:
+  replicas: 2                    # survive one pod (or node) dying
+  selector:
+    matchLabels:
+      app: hello                 # must match the pod template labels below
+  template:
+    metadata:
+      labels:
+        app: hello
+    spec:
+      containers:
+        - name: web
+          image: nginxinc/nginx-unprivileged:1.27-alpine   # pinned; listens on 8080 as non-root
+          ports:
+            - name: http
+              containerPort: 8080
+          readinessProbe:          # failing -> removed from Service endpoints (no traffic)
+            httpGet:
+              path: /
+              port: http
+            periodSeconds: 5
+            failureThreshold: 3
+          livenessProbe:           # failing -> container restarted; keep it cheap and lenient
+            httpGet:
+              path: /
+              port: http
+            initialDelaySeconds: 10
+            periodSeconds: 10
+            failureThreshold: 3
+          resources:
+            requests:              # what the scheduler reserves on a node
+              cpu: 50m
+              memory: 64Mi
+            limits:                # memory over limit -> OOMKilled; no CPU limit avoids throttling
+              memory: 128Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: hello
+spec:
+  type: ClusterIP
+  selector:
+    app: hello                   # same labels as the pods
+  ports:
+    - name: http
+      port: 80                   # what clients call: http://hello
+      targetPort: http           # the container's named port (8080)

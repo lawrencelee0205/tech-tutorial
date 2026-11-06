@@ -1,0 +1,2 @@
+-- TODO: unique index users_email_normalized_idx on users (email_normalized),
+--   built without blocking writes (CONCURRENTLY).

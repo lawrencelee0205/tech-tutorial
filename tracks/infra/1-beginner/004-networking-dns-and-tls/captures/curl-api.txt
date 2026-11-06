@@ -1,0 +1,37 @@
+* Host api.example.com:443 was resolved.
+* IPv6: (none)
+* IPv4: 203.0.113.10, 203.0.113.11
+*   Trying 203.0.113.10:443...
+* Connected to api.example.com (203.0.113.10) port 443
+* ALPN: curl offers h2,http/1.1
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+*  CAfile: /etc/ssl/certs/ca-certificates.crt
+*  CApath: /etc/ssl/certs
+* TLSv1.3 (IN), TLS handshake, Server hello (2):
+* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):
+* TLSv1.3 (IN), TLS handshake, Certificate (11):
+* TLSv1.3 (IN), TLS handshake, CERT verify (15):
+* TLSv1.3 (IN), TLS handshake, Finished (20):
+* TLSv1.3 (OUT), TLS handshake, Finished (20):
+* SSL connection using TLSv1.3 / TLS_AES_128_GCM_SHA256 / X25519 / id-ecPublicKey
+* ALPN: server accepted h2
+* Server certificate:
+*  subject: CN=api.example.com
+*  start date: Sep  2 08:14:07 2026 GMT
+*  expire date: Dec  1 08:14:06 2026 GMT
+*  subjectAltName: host "api.example.com" matched cert's "api.example.com"
+*  issuer: C=US; O=Let's Encrypt; CN=R11
+*  SSL certificate verify ok.
+* using HTTP/2
+> GET /health HTTP/2
+> Host: api.example.com
+> User-Agent: curl/8.5.0
+> Accept: */*
+>
+< HTTP/2 200
+< content-type: application/json
+< content-length: 15
+< date: Fri, 06 Nov 2026 09:00:01 GMT
+<
+{"status":"ok"}
+* Connection #0 to host api.example.com left intact

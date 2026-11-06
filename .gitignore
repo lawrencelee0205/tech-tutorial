@@ -1,0 +1,25 @@
+# secrets
+.env
+*.pem
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# node
+node_modules/
+dist/
+
+# go
+*.test
+
+# infra
+.terraform/
+*.tfstate*
+
+# editors / os
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,56 @@
+# The Deployment to scale. HPA CPU utilisation is measured against requests.cpu.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: orders-api
+spec:
+  replicas: 2              # HPA owns this after creation; omit it in GitOps to avoid fights
+  selector:
+    matchLabels:
+      app: orders-api
+  template:
+    metadata:
+      labels:
+        app: orders-api
+    spec:
+      containers:
+        - name: app
+          image: ghcr.io/example/orders-api:1.4.2
+          resources:
+            requests:
+              cpu: 500m        # 100% utilisation = 500m per pod on average
+              memory: 256Mi
+            limits:
+              memory: 512Mi
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: orders-api
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: orders-api
+  minReplicas: 2           # never a single point of failure
+  maxReplicas: 15          # cost and blast-radius cap (and protects the database)
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 60   # headroom for spikes while new pods start
+  behavior:
+    scaleUp:
+      stabilizationWindowSeconds: 0     # react to load immediately
+      policies:
+        - type: Percent
+          value: 100                    # at most double every 30s
+          periodSeconds: 30
+    scaleDown:
+      stabilizationWindowSeconds: 300   # wait 5 min of low load before removing pods
+      policies:
+        - type: Percent
+          value: 20                     # then shrink gently
+          periodSeconds: 60

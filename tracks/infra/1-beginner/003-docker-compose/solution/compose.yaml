@@ -1,0 +1,46 @@
+# Run from this folder:  docker compose up -d --build
+# Three services: app (built from ../app), db (Postgres), redis.
+
+services:
+  app:
+    build: ../app
+    ports:
+      - "8000:8000"
+    environment:
+      # Service names are DNS names on the compose network.
+      DATABASE_URL: postgres://app:${POSTGRES_PASSWORD:-devonly}@db:5432/app
+      REDIS_URL: redis://redis:6379/0
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: app
+      POSTGRES_DB: app
+      # Never commit real passwords; the default is for local dev only.
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-devonly}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:5432:5432"   # reachable from your laptop, not your Wi-Fi
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U app -d app"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  pgdata:

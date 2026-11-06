@@ -1,0 +1,43 @@
+# Optional hands-on demo: a primary and a streaming read replica.
+# Not used by ./check.sh. See the lesson README for the walkthrough.
+#
+#   cd tracks/databases/3-advanced/009-replication-and-read-replicas/replica-demo
+#   docker compose up -d
+#   docker compose exec primary psql -U learn -d learn
+#   docker compose exec replica psql -U learn -d learn
+#   docker compose down -v        # when you're done (removes both databases)
+services:
+  primary:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: learn
+      POSTGRES_PASSWORD: learn
+      POSTGRES_DB: learn
+    command: postgres -c wal_level=logical -c max_wal_senders=10 -c max_replication_slots=10
+    volumes:
+      - ./init-primary.sh:/docker-entrypoint-initdb.d/init-primary.sh:ro
+    healthcheck:
+      # TCP, so it only succeeds once the real server (not the init-time one) is up
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U learn -d learn"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  replica:
+    image: pgvector/pgvector:pg17
+    user: postgres
+    environment:
+      PGPASSWORD: learn
+    depends_on:
+      primary:
+        condition: service_healthy
+    entrypoint: ["bash", "-c"]
+    command:
+      - |
+        set -e
+        export PGDATA=/var/lib/postgresql/data/replica
+        if [ ! -s "$$PGDATA/PG_VERSION" ]; then
+          # Copy the primary's data directory; -R writes the standby settings, -S uses the slot.
+          pg_basebackup -h primary -U learn -D "$$PGDATA" -X stream -S replica1 -R -P
+        fi
+        exec postgres -D "$$PGDATA"

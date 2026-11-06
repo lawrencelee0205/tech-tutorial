@@ -1,0 +1,64 @@
+# In a real repo this lives at .github/workflows/ci.yml
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# Least privilege for the GITHUB_TOKEN: read the repo, nothing else.
+permissions:
+  contents: read
+
+# A new push to the same branch/PR cancels the now-outdated run.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip                      # reuse downloaded wheels between runs
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+
+  build:
+    needs: test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: false
+          tags: app:${{ github.sha }}     # immutable tag: exactly this commit
+          cache-from: type=gha            # Docker layer cache across runs
+          cache-to: type=gha,mode=max
+
+  deploy:
+    needs: build
+    # Only real pushes to main deploy, never PRs or other branches.
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    environment: production               # protection rules + scoped secrets live here
+    concurrency:
+      group: deploy-production            # one deploy at a time, never cancelled mid-way
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/deploy.sh "${{ github.sha }}"
+        env:
+          DEPLOY_TOKEN: ${{ secrets.DEPLOY_TOKEN }}

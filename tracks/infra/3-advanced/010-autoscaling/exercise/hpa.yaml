@@ -1,0 +1,36 @@
+# The Deployment to scale. HPA CPU utilisation is measured against requests.cpu.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: orders-api
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: orders-api
+  template:
+    metadata:
+      labels:
+        app: orders-api
+    spec:
+      containers:
+        - name: app
+          image: ghcr.io/example/orders-api:1.4.2
+          resources:
+            limits:
+              memory: 512Mi
+            # TODO: requests (cpu 500m, memory 256Mi). Without a CPU request the
+            #       HPA can't compute utilisation and reports <unknown>.
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: orders-api
+spec:
+  # TODO: scaleTargetRef -> apps/v1 Deployment orders-api
+  minReplicas: 1           # TODO: >= 2
+  maxReplicas: 100         # TODO: a deliberate cap; what can your database take? (use 15)
+  # TODO: metrics: Resource cpu, target type Utilization, averageUtilization 60
+  # TODO: behavior:
+  #   scaleUp:   stabilizationWindowSeconds 0, at most +100% per 30s
+  #   scaleDown: stabilizationWindowSeconds 300, at most -20% per 60s

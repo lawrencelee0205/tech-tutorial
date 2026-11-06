@@ -1,0 +1,12 @@
+== hpa cpu
+steady util 60% replicas 4 -> 4 tolerance
+near-target util 64% replicas 4 -> 4 tolerance
+spike util 90% replicas 4 -> 6
+night util 12% replicas 6 -> 2
+viral util 100% replicas 10 -> 15 clamped-max
+tiny-request util 150% replicas 3 -> 7
+== queue
+normal replicas 3
+backlog replicas 9
+idle replicas 0
+flood replicas 40 clamped-max

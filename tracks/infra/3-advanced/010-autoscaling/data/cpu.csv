@@ -1,0 +1,7 @@
+name,current_replicas,cpu_request_m,avg_cpu_usage_m,target_util_pct,min_replicas,max_replicas
+steady,4,500,300,60,2,15
+near-target,4,500,320,60,2,15
+spike,4,500,450,60,2,15
+night,6,500,60,60,2,15
+viral,10,500,500,50,2,15
+tiny-request,3,100,150,70,2,15

@@ -1,0 +1,12 @@
+# Defaults (= dev). Per-environment files override only what differs.
+
+# TODO: replicaCount: 1
+
+# TODO: image.repository (ghcr.io/example/orders-api) and image.tag ("1.4.2", quoted)
+
+# TODO: config: a map of non-secret settings that become env vars:
+#   LOG_LEVEL: debug, DATABASE_HOST: postgres.dev.svc.cluster.local, FEATURE_NEW_CHECKOUT: "true"
+
+# TODO: database.passwordSecret: orders-db   (the NAME of a Secret, never the password)
+
+# TODO: resources (requests cpu 50m / memory 64Mi, limits memory 128Mi)

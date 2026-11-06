@@ -1,0 +1,5 @@
+name,queue_depth,arrivals_per_s,per_pod_per_s,target_drain_s,min_replicas,max_replicas
+normal,200,50,20,60,1,40
+backlog,36000,50,20,300,1,40
+idle,0,0,20,60,0,40
+flood,500000,400,20,600,1,40

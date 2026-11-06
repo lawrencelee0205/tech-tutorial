@@ -1,0 +1,13 @@
+baseline compute 840.96
+baseline storage 510.00
+baseline egress 4500.00
+baseline total 5850.96
+baseline per_1M_requests 48.76
+rightsized instances 5 (on_demand 3, spot 2)
+optimized compute 259.30
+optimized storage 347.00
+optimized egress 2425.00
+optimized total 3031.30
+optimized per_1M_requests 25.26
+savings_pct 48.2
+biggest_baseline_line_item egress

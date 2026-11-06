@@ -1,0 +1,20 @@
+; <<>> DiG 9.18.28-0ubuntu0.24.04.1-Ubuntu <<>> api.example.com A
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 41872
+;; flags: qr rd ra; QUERY: 1, ANSWER: 3, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;api.example.com.		IN	A
+
+;; ANSWER SECTION:
+api.example.com.	300	IN	CNAME	api-lb.eu-west-1.example.net.
+api-lb.eu-west-1.example.net. 60 IN	A	203.0.113.11
+api-lb.eu-west-1.example.net. 60 IN	A	203.0.113.10
+
+;; Query time: 23 msec
+;; SERVER: 1.1.1.1#53(1.1.1.1) (UDP)
+;; WHEN: Fri Nov 06 09:00:00 UTC 2026
+;; MSG SIZE  rcvd: 120

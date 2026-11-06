@@ -1,0 +1,27 @@
+== dns api.example.com
+status NOERROR
+cname api-lb.eu-west-1.example.net
+a_records 203.0.113.10 203.0.113.11
+effective_ttl 60
+== http
+connected_ip 203.0.113.10
+http_version HTTP/2
+status 200
+== tls api.example.com
+protocol TLSv1.3
+issuer_cn R11
+not_after 2026-12-01
+days_left 25
+verify ok
+== tls old.example.com
+protocol TLSv1.2
+issuer_cn R10
+not_after 2026-10-20
+days_left -17
+verify certificate has expired
+== subnet 10.20.0.0/22
+network 10.20.0.0
+broadcast 10.20.3.255
+usable_hosts 1022
+contains 10.20.3.7 yes
+contains 10.20.4.1 no

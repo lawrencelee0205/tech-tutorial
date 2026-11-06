@@ -1,0 +1,15 @@
+{
+  "_note": "One month of the orders API. Instances are 2 vCPU / 8 GB, all on-demand today.",
+  "requests_per_month": 120000000,
+  "instances": 12,
+  "cpu_p95_utilisation_pct": 22,
+  "block_ssd_gb": 500,
+  "object_storage_gb": 20000,
+  "object_cold_fraction": 0.8,
+  "object_cold_reads_gb_per_month": 500,
+  "egress_gb_per_month": 50000,
+  "cdn_cache_hit_ratio": 0.85,
+  "target_cpu_utilisation_pct": 60,
+  "min_instances": 3,
+  "spot_fraction": 0.5
+}

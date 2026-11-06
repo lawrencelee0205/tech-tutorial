@@ -1,0 +1,67 @@
+# orders-api: it works... and it fails every security review. Harden it.
+# The app needs exactly two things from Kubernetes: read (get/watch) its own
+# ConfigMap "orders-config" to hot-reload settings, and the DB password.
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: orders-api
+---
+# TODO: a namespaced Role, not a ClusterRole; only get/watch on configmaps,
+#       only the one named orders-config (resourceNames)
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: orders-api
+rules:
+  - apiGroups: ["*"]
+    resources: ["*"]
+    verbs: ["*"]
+---
+# TODO: a RoleBinding to the Role above
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: orders-api
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: orders-api
+subjects:
+  - kind: ServiceAccount
+    name: orders-api
+    namespace: default
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: orders-api
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: orders-api
+  template:
+    metadata:
+      labels:
+        app: orders-api
+    spec:
+      # TODO: use the orders-api ServiceAccount (it's using `default` now)
+      # TODO: pod securityContext: runAsNonRoot, runAsUser/runAsGroup 10001, seccompProfile RuntimeDefault
+      containers:
+        - name: app
+          # TODO: pin by tag AND digest: ghcr.io/example/orders-api:1.4.2@sha256:<digest>
+          image: ghcr.io/example/orders-api:latest
+          securityContext:
+            privileged: true    # TODO: no. Instead: allowPrivilegeEscalation false,
+                                #       readOnlyRootFilesystem true, drop ALL capabilities
+          env:
+            - name: DATABASE_PASSWORD
+              value: "changeme-prod-123"   # TODO: from Secret orders-db, key password
+          resources:
+            requests:
+              cpu: 250m
+              memory: 256Mi
+            limits:
+              memory: 512Mi
+          # TODO: with a read-only root filesystem the app still needs a writable /tmp:
+          #       mount an emptyDir volume named tmp at /tmp

@@ -1,0 +1,4 @@
+# Production overrides: helm upgrade --install orders chart -f chart/values-prod.yaml
+# TODO: only what differs from values.yaml:
+#   replicaCount 3, LOG_LEVEL info, DATABASE_HOST orders-db.prod.internal,
+#   FEATURE_NEW_CHECKOUT "false", bigger resources (cpu 250m / 256Mi, limit 512Mi)

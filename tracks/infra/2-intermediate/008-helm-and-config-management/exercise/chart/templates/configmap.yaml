@@ -1,0 +1,5 @@
+# TODO: a ConfigMap named {{ .Release.Name }}-config whose data has one entry
+#       per key in .Values.config.  Hint:
+#   {{- range $key, $value := .Values.config }}
+#   {{ $key }}: {{ $value | quote }}
+#   {{- end }}

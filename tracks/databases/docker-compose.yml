@@ -1,0 +1,14 @@
+services:
+  db:
+    image: pgvector/pgvector:pg17 # Postgres 17 + the pgvector extension (lesson 012)
+    environment:
+      POSTGRES_USER: learn
+      POSTGRES_PASSWORD: learn
+      POSTGRES_DB: learn
+    ports:
+      - "5433:5432" # 5433 so it won't clash with a local Postgres
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:

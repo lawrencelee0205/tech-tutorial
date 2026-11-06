@@ -1,0 +1,24 @@
+[project]
+name = "machine-learning"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "pytest>=8.0",
+    "scikit-learn>=1.5",  # lessons 003+ (generators, models, pipelines)
+    "torch>=2.4",         # lessons 007+ (CPU-only build, see below)
+]
+
+# Torch comes from the CPU-only index so `uv sync` doesn't pull multi-GB CUDA wheels.
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[tool.pytest.ini_options]
+addopts = "--import-mode=importlib -q"
+testpaths = ["."]
+python_files = ["test_*.py"]

@@ -1,0 +1,14 @@
+# Production overrides: helm upgrade --install orders chart -f chart/values-prod.yaml
+replicaCount: 3
+
+config:                   # maps are deep-merged with values.yaml
+  LOG_LEVEL: info
+  DATABASE_HOST: orders-db.prod.internal
+  FEATURE_NEW_CHECKOUT: "false"
+
+resources:
+  requests:
+    cpu: 250m
+    memory: 256Mi
+  limits:
+    memory: 512Mi

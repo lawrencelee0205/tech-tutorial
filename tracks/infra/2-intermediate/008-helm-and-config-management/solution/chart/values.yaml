@@ -1,0 +1,24 @@
+# Defaults (= dev). Per-environment files override only what differs.
+replicaCount: 1
+
+image:
+  repository: ghcr.io/example/orders-api
+  tag: "1.4.2"            # quoted: an unquoted 1.10 would become the number 1.1
+
+# Non-secret config -> ConfigMap -> env vars (12-factor: config in the environment)
+config:
+  LOG_LEVEL: debug
+  DATABASE_HOST: postgres.dev.svc.cluster.local
+  FEATURE_NEW_CHECKOUT: "true"
+
+# Secrets are NOT values. We only reference a Secret created out-of-band
+# (sealed-secrets, External Secrets Operator, Vault...).
+database:
+  passwordSecret: orders-db
+
+resources:
+  requests:
+    cpu: 50m
+    memory: 64Mi
+  limits:
+    memory: 128Mi

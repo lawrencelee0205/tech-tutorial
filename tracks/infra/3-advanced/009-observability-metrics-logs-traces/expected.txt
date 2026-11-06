@@ -1,0 +1,16 @@
+slo 99.9% error_budget 0.1%
+== incident.csv
+window 1h requests 74232 errors 1395 error_ratio 0.0188 burn_rate 18.79
+window 5m requests 6059 errors 205 error_ratio 0.0338 burn_rate 33.83
+page yes
+budget_spent_last_1h 2.61%
+== blip.csv
+window 1h requests 73130 errors 211 error_ratio 0.0029 burn_rate 2.89
+window 5m requests 5937 errors 168 error_ratio 0.0283 burn_rate 28.30
+page no
+budget_spent_last_1h 0.40%
+== recovered.csv
+window 1h requests 73773 errors 1355 error_ratio 0.0184 burn_rate 18.37
+window 5m requests 6301 errors 6 error_ratio 0.0010 burn_rate 0.95
+page no
+budget_spent_last_1h 2.55%

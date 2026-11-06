@@ -1,0 +1,108 @@
+# Progress
+
+Tick a box when you finish a lesson (`- [x]`). `scripts/today.py` picks the first unticked lesson in a track.
+
+## ai-engineering
+
+- [ ] [001 · First LLM API Call](tracks/ai-engineering/1-beginner/001-first-llm-api-call/)
+- [ ] [002 · Tokens, Context and Cost](tracks/ai-engineering/1-beginner/002-tokens-context-and-cost/)
+- [ ] [003 · Prompt Design](tracks/ai-engineering/1-beginner/003-prompt-design/)
+- [ ] [004 · Structured Output](tracks/ai-engineering/1-beginner/004-structured-output/)
+- [ ] [005 · Tool Use](tracks/ai-engineering/2-intermediate/005-tool-use/)
+- [ ] [006 · Embeddings](tracks/ai-engineering/2-intermediate/006-embeddings/)
+- [ ] [007 · RAG Pipeline](tracks/ai-engineering/2-intermediate/007-rag-pipeline/)
+- [ ] [008 · Evaluations](tracks/ai-engineering/2-intermediate/008-evaluations/)
+- [ ] [009 · Agent Loops](tracks/ai-engineering/3-advanced/009-agent-loops/)
+- [ ] [010 · Guardrails and Safety](tracks/ai-engineering/3-advanced/010-guardrails-and-safety/)
+- [ ] [011 · Cost and Latency Tuning](tracks/ai-engineering/3-advanced/011-cost-and-latency-tuning/)
+- [ ] [012 · LLMs in Production](tracks/ai-engineering/3-advanced/012-llms-in-production/)
+
+## infra
+
+- [ ] [001 · Linux Shell Essentials](tracks/infra/1-beginner/001-linux-shell-essentials/)
+- [ ] [002 · Docker your First Image](tracks/infra/1-beginner/002-docker-your-first-image/)
+- [ ] [003 · Docker Compose](tracks/infra/1-beginner/003-docker-compose/)
+- [ ] [004 · Networking DNS and TLS](tracks/infra/1-beginner/004-networking-dns-and-tls/)
+- [ ] [005 · Kubernetes Basics on kind](tracks/infra/2-intermediate/005-kubernetes-basics-on-kind/)
+- [ ] [006 · CI/CD with Github Actions](tracks/infra/2-intermediate/006-ci-cd-with-github-actions/)
+- [ ] [007 · Terraform Basics](tracks/infra/2-intermediate/007-terraform-basics/)
+- [ ] [008 · Helm and Config Management](tracks/infra/2-intermediate/008-helm-and-config-management/)
+- [ ] [009 · Observability Metrics Logs Traces](tracks/infra/3-advanced/009-observability-metrics-logs-traces/)
+- [ ] [010 · Autoscaling](tracks/infra/3-advanced/010-autoscaling/)
+- [ ] [011 · Security and Secrets](tracks/infra/3-advanced/011-security-and-secrets/)
+- [ ] [012 · Cost Aware Design](tracks/infra/3-advanced/012-cost-aware-design/)
+
+## databases
+
+- [ ] [001 · Relational Modeling Basics](tracks/databases/1-beginner/001-relational-modeling-basics/)
+- [ ] [002 · Indexes and Explain](tracks/databases/1-beginner/002-indexes-and-explain/)
+- [ ] [003 · Joins and Aggregations](tracks/databases/1-beginner/003-joins-and-aggregations/)
+- [ ] [004 · Constraints and Data Integrity](tracks/databases/1-beginner/004-constraints-and-data-integrity/)
+- [ ] [005 · Transactions and Isolation](tracks/databases/2-intermediate/005-transactions-and-isolation/)
+- [ ] [006 · Locking and Deadlocks](tracks/databases/2-intermediate/006-locking-and-deadlocks/)
+- [ ] [007 · Schema Migrations](tracks/databases/2-intermediate/007-schema-migrations/)
+- [ ] [008 · Query Tuning](tracks/databases/2-intermediate/008-query-tuning/)
+- [ ] [009 · Replication and Read Replicas](tracks/databases/3-advanced/009-replication-and-read-replicas/)
+- [ ] [010 · Partitioning](tracks/databases/3-advanced/010-partitioning/)
+- [ ] [011 · MVCC and WAL Internals](tracks/databases/3-advanced/011-mvcc-and-wal-internals/)
+- [ ] [012 · pgvector and Vector Search](tracks/databases/3-advanced/012-pgvector-and-vector-search/)
+
+## machine-learning
+
+- [ ] [001 · numpy for ML](tracks/machine-learning/1-beginner/001-numpy-for-ml/)
+- [ ] [002 · Linear Regression from Scratch](tracks/machine-learning/1-beginner/002-linear-regression-from-scratch/)
+- [ ] [003 · Train Test Split and Metrics](tracks/machine-learning/1-beginner/003-train-test-split-and-metrics/)
+- [ ] [004 · Logistic Regression and Classification](tracks/machine-learning/1-beginner/004-logistic-regression-and-classification/)
+- [ ] [005 · Scikit Learn Models](tracks/machine-learning/2-intermediate/005-scikit-learn-models/)
+- [ ] [006 · Feature Engineering](tracks/machine-learning/2-intermediate/006-feature-engineering/)
+- [ ] [007 · Neural Networks in Pytorch](tracks/machine-learning/2-intermediate/007-neural-networks-in-pytorch/)
+- [ ] [008 · Overfitting and Regularization](tracks/machine-learning/2-intermediate/008-overfitting-and-regularization/)
+- [ ] [009 · Transformers Explained](tracks/machine-learning/3-advanced/009-transformers-explained/)
+- [ ] [010 · Fine Tuning Basics](tracks/machine-learning/3-advanced/010-fine-tuning-basics/)
+- [ ] [011 · Deploying a Model](tracks/machine-learning/3-advanced/011-deploying-a-model/)
+- [ ] [012 · Monitoring and Drift](tracks/machine-learning/3-advanced/012-monitoring-and-drift/)
+
+## backend
+
+- [ ] [001 · Go for Backend Engineers](tracks/backend/1-beginner/001-go-for-backend-engineers/)
+- [ ] [002 · HTTP Server and JSON API](tracks/backend/1-beginner/002-http-server-and-json-api/)
+- [ ] [003 · Testing in Go](tracks/backend/1-beginner/003-testing-in-go/)
+- [ ] [004 · Errors and Structured Logging](tracks/backend/1-beginner/004-errors-and-structured-logging/)
+- [ ] [005 · Goroutines and Channels](tracks/backend/2-intermediate/005-goroutines-and-channels/)
+- [ ] [006 · Context and Cancellation](tracks/backend/2-intermediate/006-context-and-cancellation/)
+- [ ] [007 · Middleware](tracks/backend/2-intermediate/007-middleware/)
+- [ ] [008 · gRPC Basics](tracks/backend/2-intermediate/008-grpc-basics/)
+- [ ] [009 · Retries Timeouts Circuit Breakers](tracks/backend/3-advanced/009-retries-timeouts-circuit-breakers/)
+- [ ] [010 · Profiling with pprof](tracks/backend/3-advanced/010-profiling-with-pprof/)
+- [ ] [011 · Distributed Tracing with OTel](tracks/backend/3-advanced/011-distributed-tracing-with-otel/)
+- [ ] [012 · Graceful Shutdown and Deploys](tracks/backend/3-advanced/012-graceful-shutdown-and-deploys/)
+
+## system-design
+
+- [ ] [001 · Latency Numbers and Back Of Envelope](tracks/system-design/1-beginner/001-latency-numbers-and-back-of-envelope/)
+- [ ] [002 · Caching Strategies](tracks/system-design/1-beginner/002-caching-strategies/)
+- [ ] [003 · Client Server and HTTP](tracks/system-design/1-beginner/003-client-server-and-http/)
+- [ ] [004 · Load Balancing](tracks/system-design/1-beginner/004-load-balancing/)
+- [ ] [005 · Queues and Async Processing](tracks/system-design/2-intermediate/005-queues-and-async-processing/)
+- [ ] [006 · Consistency vs Availability](tracks/system-design/2-intermediate/006-consistency-vs-availability/)
+- [ ] [007 · Rate Limiting](tracks/system-design/2-intermediate/007-rate-limiting/)
+- [ ] [008 · Sharding and Partitioning](tracks/system-design/2-intermediate/008-sharding-and-partitioning/)
+- [ ] [009 · Design a URL Shortener](tracks/system-design/3-advanced/009-design-a-url-shortener/)
+- [ ] [010 · Design a News Feed](tracks/system-design/3-advanced/010-design-a-news-feed/)
+- [ ] [011 · Design a Payments System](tracks/system-design/3-advanced/011-design-a-payments-system/)
+- [ ] [012 · Designing Systems with LLMs](tracks/system-design/3-advanced/012-designing-systems-with-llms/)
+
+## frontend
+
+- [ ] [001 · HTML CSS and the DOM](tracks/frontend/1-beginner/001-html-css-and-the-dom/)
+- [ ] [002 · Typescript Basics](tracks/frontend/1-beginner/002-typescript-basics/)
+- [ ] [003 · Fetch and Async](tracks/frontend/1-beginner/003-fetch-and-async/)
+- [ ] [004 · Forms and Validation](tracks/frontend/1-beginner/004-forms-and-validation/)
+- [ ] [005 · React Components and State](tracks/frontend/2-intermediate/005-react-components-and-state/)
+- [ ] [006 · React Effects and Data Fetching](tracks/frontend/2-intermediate/006-react-effects-and-data-fetching/)
+- [ ] [007 · Calling your Own Backend](tracks/frontend/2-intermediate/007-calling-your-own-backend/)
+- [ ] [008 · Routing](tracks/frontend/2-intermediate/008-routing/)
+- [ ] [009 · Web Performance](tracks/frontend/3-advanced/009-web-performance/)
+- [ ] [010 · Accessibility](tracks/frontend/3-advanced/010-accessibility/)
+- [ ] [011 · Frontend Testing](tracks/frontend/3-advanced/011-frontend-testing/)
+- [ ] [012 · Streaming Ai Responses in a UI](tracks/frontend/3-advanced/012-streaming-ai-responses-in-a-ui/)

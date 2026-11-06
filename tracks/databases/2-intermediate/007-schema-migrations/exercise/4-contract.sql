@@ -1,0 +1,3 @@
+-- TODO: make email_normalized NOT NULL-enforced without a long full-table lock:
+--   ADD CONSTRAINT users_email_normalized_not_null CHECK (email_normalized IS NOT NULL) NOT VALID,
+--   then VALIDATE CONSTRAINT in a separate statement.

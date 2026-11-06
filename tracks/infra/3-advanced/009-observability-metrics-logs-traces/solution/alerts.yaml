@@ -1,0 +1,36 @@
+# Prometheus alerting rules for the orders API. Validate: promtool check rules alerts.yaml
+groups:
+  - name: orders-api-slo
+    rules:
+      # Fast burn: spending 2% of the 30-day error budget per hour (14.4x).
+      # Long window (1h) = significant; short window (5m) = still happening.
+      - alert: ErrorBudgetBurnFast
+        expr: |
+          (
+            sum(rate(http_requests_total{job="orders-api", code=~"5.."}[1h]))
+            / sum(rate(http_requests_total{job="orders-api"}[1h]))
+          ) > (14.4 * 0.001)
+          and
+          (
+            sum(rate(http_requests_total{job="orders-api", code=~"5.."}[5m]))
+            / sum(rate(http_requests_total{job="orders-api"}[5m]))
+          ) > (14.4 * 0.001)
+        for: 2m
+        labels:
+          severity: page
+        annotations:
+          summary: "orders-api is burning its 99.9% error budget 14x too fast"
+          runbook_url: https://runbooks.example.com/orders-api/error-budget-burn
+
+      # p99 latency from a histogram: aggregate buckets across instances BY le first.
+      - alert: HighLatencyP99
+        expr: |
+          histogram_quantile(0.99,
+            sum by (le) (rate(http_request_duration_seconds_bucket{job="orders-api"}[5m]))
+          ) > 0.5
+        for: 10m
+        labels:
+          severity: ticket
+        annotations:
+          summary: "orders-api p99 latency above 500ms for 10 minutes"
+          runbook_url: https://runbooks.example.com/orders-api/high-latency

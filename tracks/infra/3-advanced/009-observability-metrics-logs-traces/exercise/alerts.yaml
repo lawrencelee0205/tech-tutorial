@@ -1,0 +1,25 @@
+# Prometheus alerting rules for the orders API. Validate: promtool check rules alerts.yaml
+groups:
+  - name: orders-api-slo
+    rules:
+      - alert: ErrorBudgetBurnFast
+        # BUG: a counter only ever goes up, so this fires forever once 100 errors
+        #      have *ever* happened. Alert on a ratio of rates instead.
+        # TODO: fast burn for a 99.9% SLO: error ratio > 14.4 * 0.001 over BOTH [1h] AND [5m]
+        #       error ratio = sum(rate(http_requests_total{job="orders-api", code=~"5.."}[W]))
+        #                   / sum(rate(http_requests_total{job="orders-api"}[W]))
+        expr: http_requests_total{code=~"5.."} > 100
+        # TODO: for: 2m
+        labels:
+          severity: warning   # TODO: this one should wake someone up: severity page
+        # TODO: annotations: summary and runbook_url
+
+      - alert: HighLatencyP99
+        # BUG: without `sum by (le)` this computes a p99 per pod and label set,
+        #      not the service's p99.
+        expr: |
+          histogram_quantile(0.99, rate(http_request_duration_seconds_bucket{job="orders-api"}[5m])) > 0.5
+        for: 10m
+        labels:
+          severity: ticket
+        # TODO: annotations: summary and runbook_url

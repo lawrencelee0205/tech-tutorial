@@ -1,0 +1,39 @@
+# A web Deployment + Service. Apply with:  kubectl apply -f exercise/app.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hello
+  labels:
+    app: hello
+spec:
+  replicas: 1                    # TODO: at least 2, so one pod can die without an outage
+  selector:
+    matchLabels:
+      app: hello
+  template:
+    metadata:
+      labels:
+        app: hello
+    spec:
+      containers:
+        - name: web
+          image: nginxinc/nginx-unprivileged:latest   # TODO: pin a version, e.g. 1.27-alpine
+          ports:
+            - name: http
+              containerPort: 8080
+          # TODO: readinessProbe: httpGet path / on port http (gates traffic)
+          # TODO: livenessProbe:  httpGet path / on port http (restarts a hung container)
+          # TODO: resources: requests cpu 50m / memory 64Mi, limits memory 128Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: hello
+spec:
+  type: ClusterIP
+  selector:
+    app: web                     # TODO: this Service selects zero pods. Why?
+  ports:
+    - name: http
+      port: 80
+      targetPort: 80             # TODO: must point at the container's port

@@ -1,0 +1,49 @@
+CONNECTED(00000003)
+depth=2 C = US, O = Internet Security Research Group, CN = ISRG Root X1
+verify return:1
+depth=1 C = US, O = Let's Encrypt, CN = R10
+verify return:1
+depth=0 CN = old.example.com
+verify error:num=10:certificate has expired
+notAfter=Oct 20 12:00:00 2026 GMT
+verify return:1
+---
+Certificate chain
+ 0 s:CN = old.example.com
+   i:C = US, O = Let's Encrypt, CN = R10
+   a:PKEY: rsaEncryption, 2048 (bit); sigalg: RSA-SHA256
+   v:NotBefore: Jul 22 12:00:01 2026 GMT; NotAfter: Oct 20 12:00:00 2026 GMT
+ 1 s:C = US, O = Let's Encrypt, CN = R10
+   i:C = US, O = Internet Security Research Group, CN = ISRG Root X1
+   a:PKEY: rsaEncryption, 2048 (bit); sigalg: RSA-SHA256
+   v:NotBefore: Mar 13 00:00:00 2024 GMT; NotAfter: Mar 12 23:59:59 2027 GMT
+---
+Server certificate
+-----BEGIN CERTIFICATE-----
+(certificate body omitted)
+-----END CERTIFICATE-----
+subject=CN = old.example.com
+issuer=C = US, O = Let's Encrypt, CN = R10
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: RSA-PSS
+Server Temp Key: X25519, 253 bits
+---
+SSL handshake has read 3120 bytes and written 312 bytes
+Verification error: certificate has expired
+---
+New, TLSv1.2, Cipher is ECDHE-RSA-AES128-GCM-SHA256
+Server public key is 2048 bit
+Secure Renegotiation IS supported
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+SSL-Session:
+    Protocol  : TLSv1.2
+    Cipher    : ECDHE-RSA-AES128-GCM-SHA256
+    Verify return code: 10 (certificate has expired)
+---
+Verify return code: 10 (certificate has expired)
+---
+DONE

@@ -1,0 +1,12 @@
+{
+  "_note": "Illustrative prices in USD, roughly shaped like a big cloud's list prices. Not a quote.",
+  "hours_per_month": 730,
+  "instance_on_demand_per_hour": 0.096,
+  "spot_discount": 0.65,
+  "block_ssd_per_gb_month": 0.10,
+  "object_standard_per_gb_month": 0.023,
+  "object_infrequent_per_gb_month": 0.0125,
+  "object_infrequent_retrieval_per_gb": 0.01,
+  "internet_egress_per_gb": 0.09,
+  "cdn_egress_per_gb": 0.035
+}

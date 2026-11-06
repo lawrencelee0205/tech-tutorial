@@ -1,0 +1,26 @@
+# Run from this folder:  docker compose up -d --build
+# Three services: app (built from ../app), db (Postgres), redis.
+
+services:
+  app:
+    build: ../app
+    # TODO: publish container port 8000 on host port 8000
+    # TODO: environment:
+    #         DATABASE_URL  -> postgres://app:<password>@db:5432/app
+    #         REDIS_URL     -> redis://redis:6379/0
+    #       (use the service names as hostnames, never localhost)
+    # TODO: depends_on db AND redis with `condition: service_healthy`
+
+  db:
+    # TODO: a version-pinned Postgres image (e.g. postgres:16-alpine)
+    # TODO: environment POSTGRES_USER=app, POSTGRES_DB=app and
+    #       POSTGRES_PASSWORD read from the shell/.env: ${POSTGRES_PASSWORD:-devonly}
+    # TODO: a named volume `pgdata` mounted at /var/lib/postgresql/data
+    # TODO: healthcheck using pg_isready (interval, timeout, retries)
+    # Optional: publish 5432 for local tools, but ONLY on 127.0.0.1
+
+  redis:
+    # TODO: a version-pinned Redis image (e.g. redis:7-alpine)
+    # TODO: healthcheck using `redis-cli ping`
+
+# TODO: declare the named volume(s) at the top level

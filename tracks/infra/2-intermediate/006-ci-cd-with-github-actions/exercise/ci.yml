@@ -1,0 +1,32 @@
+# In a real repo this lives at .github/workflows/ci.yml
+name: ci
+
+on:
+  push:
+  # TODO: run on pushes to main only, and on every pull_request
+
+# TODO: top-level `permissions:` with contents: read (least privilege)
+
+# TODO: top-level `concurrency:` so a new push cancels the outdated run
+#       (group: ci-${{ github.ref }}, cancel-in-progress: true)
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    # TODO: timeout-minutes (every job)
+    # TODO: strategy.matrix over python-version "3.11" and "3.12"
+    steps:
+      - uses: actions/checkout@main            # TODO: pin to a release tag, not a branch
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"               # TODO: use the matrix value
+          # TODO: enable pip caching
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+
+  # TODO: build job: needs test; checkout, docker/setup-buildx-action@v3,
+  #       docker/build-push-action@v6 with tags app:${{ github.sha }} and gha cache
+
+  # TODO: deploy job: needs build; only on push to refs/heads/main;
+  #       environment: production; no cancel-in-progress for deploys;
+  #       run ./scripts/deploy.sh with DEPLOY_TOKEN from secrets
