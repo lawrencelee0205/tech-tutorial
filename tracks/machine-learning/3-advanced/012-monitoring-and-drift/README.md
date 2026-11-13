@@ -66,6 +66,7 @@ uv run pytest 3-advanced/012-monitoring-and-drift
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (kinds of drift, PSI, the KS statistic, effect size vs p-values, performance monitoring, alert hygiene), each with a drill
 - [Evidently AI: data drift explained](https://www.evidentlyai.com/ml-in-production/data-drift)
 - [Google: ML monitoring (Rules of ML, "monitor your models")](https://developers.google.com/machine-learning/guides/rules-of-ml)
 - [Chip Huyen: data distribution shifts and monitoring](https://huyenchip.com/2022/02/07/data-distribution-shifts-and-monitoring.html)

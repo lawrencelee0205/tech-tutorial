@@ -58,6 +58,7 @@ uv run pytest 1-beginner/001-numpy-for-ml
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (shapes and dtypes, axes and reductions, broadcasting, vectorization, reproducible randomness, standardization), each with a drill
 - [numpy broadcasting](https://numpy.org/doc/stable/user/basics.broadcasting.html)
 
 ## Next

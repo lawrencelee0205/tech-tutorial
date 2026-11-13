@@ -61,6 +61,7 @@ uv run pytest 2-intermediate/008-evaluations
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (code-based graders, LLM judges, judge agreement and kappa, dataset sources, comparing runs and ship gates, noise and hold-out sets), each with a drill
 - [Define success criteria and build evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)
 - [Your AI product needs evals (Hamel Husain)](https://hamel.dev/blog/posts/evals/)
 

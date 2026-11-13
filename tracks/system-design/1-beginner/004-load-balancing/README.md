@@ -57,6 +57,7 @@ Fill in `exercise/worksheet.md`, then compare with `solution/worksheet.md`.
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (L4 vs L7, algorithms, health checks, sticky sessions vs stateless, capacity with a failure domain gone), each with a drill
 - [Sam Rose: Load balancing (interactive visual essay)](https://samwho.dev/load-balancing/)
 - [Google SRE book: Load balancing in the datacenter](https://sre.google/sre-book/load-balancing-datacenter/)
 

@@ -70,6 +70,7 @@ The tests drive your loop with a scripted fake client, the same technique you'd 
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (the loop and message protocol, agent or workflow, guards, context growth, status codes, beyond the hand-written loop), each with a drill
 - [Building effective agents (Anthropic)](https://www.anthropic.com/engineering/building-effective-agents)
 - [Tool use: the agentic loop](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
 

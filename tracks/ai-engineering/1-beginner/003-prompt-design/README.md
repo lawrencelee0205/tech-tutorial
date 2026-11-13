@@ -57,6 +57,7 @@ uv run pytest 1-beginner/003-prompt-design
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (writing a spec, separating instructions from data, few-shot examples, current-model changes, prompts as code), each with a drill
 - [Prompt engineering overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)
 - [Use XML tags to structure prompts](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/use-xml-tags)
 

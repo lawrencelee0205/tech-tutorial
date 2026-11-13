@@ -67,6 +67,7 @@ uv run pytest 2-intermediate/005-tool-use
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (the tool-use round trip, tool contracts, tool choice, parallel calls and errors as data, untrusted tool input), each with a drill
 - [Tool use overview](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
 - [Writing effective tools for agents](https://www.anthropic.com/engineering/writing-tools-for-agents)
 

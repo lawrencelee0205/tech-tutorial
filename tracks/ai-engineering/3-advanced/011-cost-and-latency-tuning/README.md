@@ -67,6 +67,7 @@ uv run pytest 3-advanced/011-cost-and-latency-tuning
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (cost per completed task, prompt caching, the Batches API, effort and output length, routing by evidence, latency and percentiles), each with a drill
 - [Prompt caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching)
 - [Batch processing](https://platform.claude.com/docs/en/build-with-claude/batch-processing)
 

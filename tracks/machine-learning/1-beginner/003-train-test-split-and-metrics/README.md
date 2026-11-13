@@ -65,6 +65,7 @@ Bonus: in `test_cross_validate`, print the five fold scores. How big is the spre
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (holding data out, the confusion matrix, precision/recall/F-scores, ROC-AUC, imbalanced data, cross-validation), each with a drill
 - [scikit-learn: model evaluation](https://scikit-learn.org/stable/modules/model_evaluation.html)
 - [Google ML crash course: classification metrics](https://developers.google.com/machine-learning/crash-course/classification)
 

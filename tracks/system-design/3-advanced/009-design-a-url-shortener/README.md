@@ -45,6 +45,7 @@ Work through `exercise/worksheet.md` step by step (timebox each section; that's 
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (the design walkthrough, key space and collisions, generating short codes, redirect status codes and caching), each with a drill
 - [System Design Primer (see the Pastebin/bit.ly walkthrough)](https://github.com/donnemartin/system-design-primer)
 
 ## Next

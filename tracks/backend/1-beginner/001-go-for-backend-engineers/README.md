@@ -65,6 +65,7 @@ Done = `ok`. Then compare with `solution/`.
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (errors, interfaces, structs and pointers, maps and slices, mutexes, tooling), each with a drill
 - [A Tour of Go](https://go.dev/tour/)
 - [Effective Go: errors](https://go.dev/doc/effective_go#errors)
 

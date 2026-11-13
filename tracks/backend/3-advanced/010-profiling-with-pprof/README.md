@@ -68,6 +68,7 @@ go tool pprof -sample_index=alloc_space -list JoinInts mem.out
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (benchmarks, allocations, escape analysis, pprof, budgets in tests), each with a drill
 - [Go blog: Profiling Go programs](https://go.dev/blog/pprof)
 - [Diagnostics (official)](https://go.dev/doc/diagnostics)
 - [A guide to the Go garbage collector](https://go.dev/doc/gc-guide)

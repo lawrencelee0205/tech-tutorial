@@ -59,6 +59,7 @@ Done = `PASS`. The check compares each view's rows with a reference query and in
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (reading EXPLAIN, statistics and estimates, sargable predicates, NOT IN and anti joins, keyset pagination, the tuning loop), each with a drill
 - [PostgreSQL: using EXPLAIN](https://www.postgresql.org/docs/current/using-explain.html)
 - [Use The Index, Luke: pagination done the right way](https://use-the-index-luke.com/no-offset)
 - [pg_stat_statements](https://www.postgresql.org/docs/current/pgstatstatements.html)

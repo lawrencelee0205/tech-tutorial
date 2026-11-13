@@ -52,6 +52,7 @@ Fill in `exercise/worksheet.md`, then compare with `solution/worksheet.md`.
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (shard last, strategies, choosing a shard key, hot spots, resharding, cross-shard queries), each with a drill
 - [Discord: How Discord stores trillions of messages](https://discord.com/blog/how-discord-stores-trillions-of-messages)
 - [Amazon Dynamo paper (consistent hashing, quorums)](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf)
 

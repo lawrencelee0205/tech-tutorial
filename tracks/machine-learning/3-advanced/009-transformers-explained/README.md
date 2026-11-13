@@ -61,6 +61,7 @@ Read the last two tests: they *prove* that the causal mask hides the future, and
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (tokenization, embeddings, attention, the causal mask, positional encoding, cost and the KV cache), each with a drill
 - [The Illustrated Transformer (Jay Alammar)](https://jalammar.github.io/illustrated-transformer/)
 - [Andrej Karpathy: Let's build GPT from scratch (video)](https://www.youtube.com/watch?v=kCc8FmEb1nY)
 - [Attention Is All You Need (2017)](https://arxiv.org/abs/1706.03762)

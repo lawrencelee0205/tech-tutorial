@@ -81,6 +81,7 @@ Done = `PASS`.
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (providers and pinning, resources and the dependency graph, variables and outputs, state, reading plans, team and CI workflow), each with a drill
 - [Terraform tutorials: Get started](https://developer.hashicorp.com/terraform/tutorials)
 - [State: purpose and sensitive data](https://developer.hashicorp.com/terraform/language/state/sensitive-data)
 - [Refactoring with `moved` blocks](https://developer.hashicorp.com/terraform/language/modules/develop/refactoring)

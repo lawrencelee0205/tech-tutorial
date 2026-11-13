@@ -65,6 +65,7 @@ uv run pytest 3-advanced/012-llms-in-production
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (retries, fallbacks, rate limits, observability, alerting, change management, graceful degradation and circuit breakers), each with a drill
 - [Errors and rate limits](https://platform.claude.com/docs/en/api/errors)
 - [Exponential backoff and jitter (AWS)](https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/)
 

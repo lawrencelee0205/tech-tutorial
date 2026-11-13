@@ -66,6 +66,7 @@ uv run pytest 1-beginner/004-structured-output
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (how structured outputs work, what the guarantee misses, boundary validation, business rules, schema design), each with a drill
 - [Structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
 - [JSON Schema reference](https://json-schema.org/understanding-json-schema/)
 

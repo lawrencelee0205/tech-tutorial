@@ -54,6 +54,7 @@ Work through `exercise/worksheet.md` using the 8-step structure from lesson 009,
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (fan-out on write, fan-out on read, the celebrity problem and the hybrid, feed storage with IDs and cursors, ranked feeds), each with a drill
 - [InfoQ: Timelines at Scale (Twitter, Raffi Krikorian)](https://www.infoq.com/presentations/Twitter-Timeline-Scalability/)
 
 ## Next

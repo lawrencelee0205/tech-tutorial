@@ -66,6 +66,7 @@ uv run pytest 3-advanced/010-guardrails-and-safety
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (prompt injection, input validation, PII redaction, spotlighting and quarantine, blast radius, output checks and canaries, fail-safe logging), each with a drill
 - [Mitigate jailbreaks and prompt injections](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks)
 - [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)
 

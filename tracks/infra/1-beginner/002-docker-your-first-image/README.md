@@ -72,6 +72,7 @@ Done = `PASS`. Bonus: check the size with `docker images tech-tutorial/infra-002
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (images and layers, Dockerfile instructions, build cache, base images, non-root, running and debugging), each with a drill
 - [Dockerfile best practices](https://docs.docker.com/build/building/best-practices/)
 
 ## Next

@@ -68,6 +68,7 @@ Done = `./check.sh 1-beginner/002-indexes-and-explain` prints `PASS`.
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (what an index is, reading EXPLAIN, composite indexes, expression and partial indexes, selectivity and statistics), each with a drill
 - [Use The Index, Luke](https://use-the-index-luke.com/), the best free guide to SQL indexing
 - [PostgreSQL: using EXPLAIN](https://www.postgresql.org/docs/current/using-explain.html)
 

@@ -75,6 +75,7 @@ Done = `PASS`. Use `expected.txt` to check your format, but compute every number
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (pipes and redirection, grep, awk, sort and uniq, strict mode, exit codes), each with a drill
 - [The Art of Command Line](https://github.com/jlevy/the-art-of-command-line)
 - [GNU awk user guide](https://www.gnu.org/software/gawk/manual/gawk.html)
 

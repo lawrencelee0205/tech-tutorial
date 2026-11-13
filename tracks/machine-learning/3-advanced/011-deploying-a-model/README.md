@@ -64,6 +64,7 @@ The service has no HTTP on purpose: wrapping `ModelService.predict` in FastAPI o
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (shipping the pipeline, artifacts and metadata, validating at the boundary, batch vs online), each with a drill
 - [scikit-learn: model persistence (and its security caveats)](https://scikit-learn.org/stable/model_persistence.html)
 - [Google: Rules of ML (training-serving skew)](https://developers.google.com/machine-learning/guides/rules-of-ml)
 

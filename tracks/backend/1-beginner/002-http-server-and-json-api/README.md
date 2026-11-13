@@ -84,6 +84,7 @@ Bonus: add a `main.go` that calls `http.ListenAndServe(":8080", NewServer(NewSto
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (handlers and routing, JSON in and out, status codes, API contract details, testing handlers, timeouts and shutdown), each with a drill
 - [net/http routing enhancements (Go 1.22)](https://go.dev/blog/routing-enhancements)
 
 ## Next

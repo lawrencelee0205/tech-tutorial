@@ -73,6 +73,7 @@ uv run python 1-beginner/001-first-llm-api-call/exercise/ask.py "Explain idempot
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (the request, statelessness, response content blocks, stop reasons, refusal fallback, testing without the network), each with a drill
 - [Messages API reference](https://platform.claude.com/docs/en/api/messages)
 - [Refusals and fallback](https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback)
 

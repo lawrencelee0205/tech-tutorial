@@ -67,6 +67,7 @@ Done = `PASS`. Use `expected.txt` to check your format, but compute every value 
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (layer-by-layer debugging, DNS and TTL, TLS, CIDR), each with a drill
 - [How DNS works (Cloudflare)](https://www.cloudflare.com/learning/dns/what-is-dns/)
 - [Julia Evans: How DNS works zine](https://wizardzines.com/zines/dns/)
 - [Python `ipaddress` HOWTO](https://docs.python.org/3/howto/ipaddress.html)

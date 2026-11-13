@@ -63,6 +63,7 @@ Bonus: print `train_err` and `val_err` from the validation-curve test side by si
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (bias vs variance, validation curves, learning curves, the L2 penalty, dropout, early stopping), each with a drill
 - [scikit-learn: validation and learning curves](https://scikit-learn.org/stable/modules/learning_curve.html)
 - [Dropout paper (Srivastava et al., 2014)](https://jmlr.org/papers/v15/srivastava14a.html)
 

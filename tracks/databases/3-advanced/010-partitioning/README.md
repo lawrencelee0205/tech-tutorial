@@ -70,6 +70,7 @@ docker compose exec db psql -U learn -d learn -c "SET search_path TO lesson; EXP
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (declarative partitioning, partition pruning, retention with detach and drop, keys and indexes, creating partitions ahead and the default partition, when not to partition), each with a drill
 - [PostgreSQL: table partitioning](https://www.postgresql.org/docs/current/ddl-partitioning.html)
 - [pg_partman: automated partition maintenance](https://github.com/pgpartman/pg_partman)
 

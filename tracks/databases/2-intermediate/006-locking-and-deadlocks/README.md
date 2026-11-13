@@ -89,6 +89,7 @@ Now recreate `claim_jobs` without `SKIP LOCKED` (`DROP FUNCTION claim_jobs; CREA
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (row locks, table locks, lock queues, deadlocks, SKIP LOCKED job queues, optimistic and advisory locks), each with a drill
 - [PostgreSQL: explicit locking (lock modes, conflict table)](https://www.postgresql.org/docs/current/explicit-locking.html)
 - [PostgreSQL: SELECT ... FOR UPDATE / SKIP LOCKED](https://www.postgresql.org/docs/current/sql-select.html#SQL-FOR-UPDATE-SHARE)
 

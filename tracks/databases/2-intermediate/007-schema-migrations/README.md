@@ -67,6 +67,7 @@ Tip: if `./check.sh` seems to hang at the index step, a psql session you left op
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (locks and lock_timeout, expand and contract, cheap and expensive DDL, batched backfills, CREATE INDEX CONCURRENTLY), each with a drill
 - [PostgreSQL: ALTER TABLE (notes on locks and rewrites)](https://www.postgresql.org/docs/current/sql-altertable.html)
 - [PostgreSQL: building indexes concurrently](https://www.postgresql.org/docs/current/sql-createindex.html#SQL-CREATEINDEX-CONCURRENTLY)
 - [Strong Migrations: a checklist of dangerous operations](https://github.com/ankane/strong_migrations)

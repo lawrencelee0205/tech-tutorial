@@ -57,6 +57,7 @@ Fill in `exercise/worksheet.md` with pen-and-paper math (no calculator for the f
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (latency numbers, handy conversions, the back-of-envelope method, sanity checks), each with a drill
 - [Latency numbers every programmer should know (interactive)](https://colin-scott.github.io/personal_website/research/interactive_latency.html)
 
 ## Next

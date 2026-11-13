@@ -91,6 +91,7 @@ Done = `PASS`.
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (code, config and secrets, chart anatomy, templates, values and override order, rolling config changes, YAML types, secrets in Helm, release lifecycle), each with a drill
 - [The Twelve-Factor App: Config](https://12factor.net/config)
 - [Helm: chart template guide](https://helm.sh/docs/chart_template_guide/)
 - [Helm tips: automatically roll deployments](https://helm.sh/docs/howto/charts_tips_and_tricks/#automatically-roll-deployments)

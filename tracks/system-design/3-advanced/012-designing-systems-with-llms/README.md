@@ -55,6 +55,7 @@ Work through `exercise/worksheet.md` using the 8-step structure from lesson 009,
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (budgets, RAG, caching, evals, fallbacks, human-in-the-loop, prompt injection boundaries), each with a drill
 - [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)
 - [Anthropic: Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)
 

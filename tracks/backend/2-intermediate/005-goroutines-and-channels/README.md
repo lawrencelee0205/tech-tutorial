@@ -67,6 +67,7 @@ Done = `ok` **with `-race`**. Stuck for 10+ minutes? Look at `solution/`. In rea
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (goroutines, channels, WaitGroup, the three shapes, bounding concurrency, loop variables), each with a drill
 - [Go blog: Pipelines and cancellation](https://go.dev/blog/pipelines)
 - [Go memory model](https://go.dev/ref/mem)
 

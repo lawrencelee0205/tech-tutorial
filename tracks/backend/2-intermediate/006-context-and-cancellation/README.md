@@ -68,6 +68,7 @@ Done = `ok`. Stuck for 10+ minutes? Look at `solution/`.
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (what a context carries, the context tree, deadlines, conventions and values, goroutine leaks, cancel on first error), each with a drill
 - [Go blog: Go concurrency patterns: context](https://go.dev/blog/context)
 - [`context` package docs](https://pkg.go.dev/context)
 

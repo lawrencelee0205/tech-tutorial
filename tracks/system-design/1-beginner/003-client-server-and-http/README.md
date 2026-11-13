@@ -60,6 +60,7 @@ Fill in `exercise/worksheet.md`, then compare with `solution/worksheet.md`.
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (request lifecycle, HTTP versions, methods and idempotency, status codes, REST resource design), each with a drill
 - [MDN: An overview of HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview)
 - [High Performance Browser Networking (free book)](https://hpbn.co/)
 

@@ -64,6 +64,7 @@ Done = `PASS`.
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (why the database, domains, partial and expression unique indexes, exclusion constraints, deferrable constraints, generated columns), each with a drill
 - [PostgreSQL: exclusion constraints](https://www.postgresql.org/docs/current/ddl-constraints.html#DDL-CONSTRAINTS-EXCLUSION)
 - [PostgreSQL: range types](https://www.postgresql.org/docs/current/rangetypes.html)
 - [PostgreSQL: generated columns](https://www.postgresql.org/docs/current/ddl-generated-columns.html)

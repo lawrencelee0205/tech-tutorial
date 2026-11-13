@@ -73,6 +73,7 @@ Done = `PASS`. The check compares your views with answers worked out by hand, an
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (join types, the LEFT JOIN filter trap, fan-out, GROUP BY and HAVING, window functions), each with a drill
 - [PostgreSQL tutorial: window functions](https://www.postgresql.org/docs/current/tutorial-window.html)
 - [PostgreSQL: table expressions (joins, GROUP BY, HAVING)](https://www.postgresql.org/docs/current/queries-table-expressions.html)
 

@@ -59,6 +59,7 @@ uv run pytest 1-beginner/004-logistic-regression-and-classification
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (the sigmoid and log-odds, log loss, the gradient, numerical stability, the decision threshold), each with a drill
 - [Google ML crash course: logistic regression](https://developers.google.com/machine-learning/crash-course/logistic-regression)
 - [scikit-learn: tuning the decision threshold](https://scikit-learn.org/stable/modules/classification_threshold.html)
 

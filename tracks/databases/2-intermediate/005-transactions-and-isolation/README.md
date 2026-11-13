@@ -89,6 +89,7 @@ Both commit and nobody is on duty. Reset with `UPDATE on_call SET on_duty = true
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (transactions and savepoints, isolation levels, lost updates, write skew, short transactions and retries), each with a drill
 - [PostgreSQL: transaction isolation](https://www.postgresql.org/docs/current/transaction-iso.html)
 - [Martin Kleppmann, *Designing Data-Intensive Applications*, ch. 7 "Transactions"](https://dataintensive.net/)
 

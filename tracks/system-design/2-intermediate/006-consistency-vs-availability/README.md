@@ -51,6 +51,7 @@ Fill in `exercise/worksheet.md`, then compare with `solution/worksheet.md`.
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (CAP, PACELC, sync and async replication, replication-lag anomalies, quorums, mixing consistency levels), each with a drill
 - [Martin Kleppmann: Please stop calling databases CP or AP](https://martin.kleppmann.com/2015/05/11/please-stop-calling-databases-cp-or-ap.html)
 - [Jepsen: consistency models map](https://jepsen.io/consistency)
 

@@ -61,6 +61,7 @@ Real-world next step (needs module downloads): wrap a server with `otelhttp.NewH
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (traces and spans, span context, traceparent, propagation, sampling, OpenTelemetry), each with a drill
 - [W3C Trace Context spec](https://www.w3.org/TR/trace-context/)
 - [OpenTelemetry: traces concepts](https://opentelemetry.io/docs/concepts/signals/traces/)
 - [OpenTelemetry Go getting started](https://opentelemetry.io/docs/languages/go/getting-started/)

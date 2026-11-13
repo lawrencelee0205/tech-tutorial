@@ -71,6 +71,7 @@ Done = `PASS`.
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (the three signals, structured logs, RED and USE, metric types and PromQL, histograms and percentiles, SLOs and burn rate, multi-window alerts, good alerts), each with a drill
 - [Google SRE workbook: Alerting on SLOs](https://sre.google/workbook/alerting-on-slos/)
 - [Prometheus: metric types](https://prometheus.io/docs/concepts/metric_types/) and [histograms and summaries](https://prometheus.io/docs/practices/histograms/)
 - [OpenTelemetry concepts](https://opentelemetry.io/docs/concepts/)

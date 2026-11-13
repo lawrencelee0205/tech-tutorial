@@ -58,6 +58,7 @@ Bonus: print `losses[::50]` and watch the loss fall. Then try `lr=0.001` and `lr
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (the linear model, MSE, the gradient, gradient descent flavours, the learning rate, the closed form, gradient checking), each with a drill
 - [Google ML crash course: linear regression](https://developers.google.com/machine-learning/crash-course/linear-regression)
 
 ## Next

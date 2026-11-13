@@ -65,6 +65,7 @@ Done = `ok`. Stuck for 10+ minutes? Look at `solution/`.
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (wrapped errors, two audiences, slog, request IDs in context, log levels), each with a drill
 - [Go blog: Working with errors in Go 1.13](https://go.dev/blog/go1.13-errors)
 - [Go blog: Structured logging with slog](https://go.dev/blog/slog)
 

@@ -63,6 +63,7 @@ Done = `PASS`. Real-world tools: [Infracost](https://www.infracost.io/docs/) sho
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (unit economics, right-sizing, spot capacity, commitments, storage tiering, network and CDN, deleting idle resources, tags and budgets), each with a drill
 - [AWS Well-Architected: Cost Optimization pillar](https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/welcome.html)
 - [FinOps Foundation: FinOps principles](https://www.finops.org/framework/principles/)
 - [The Frugal Architect](https://thefrugalarchitect.com/)

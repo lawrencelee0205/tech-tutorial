@@ -63,6 +63,7 @@ uv run pytest 3-advanced/010-fine-tuning-basics
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (transfer learning, freezing, LoRA, prompt vs RAG vs fine-tune), each with a drill
 - [LoRA paper (Hu et al., 2021)](https://arxiv.org/abs/2106.09685)
 - [Hugging Face PEFT docs](https://huggingface.co/docs/peft/index)
 - [PyTorch: transfer learning tutorial](https://pytorch.org/tutorials/beginner/transfer_learning_tutorial.html)

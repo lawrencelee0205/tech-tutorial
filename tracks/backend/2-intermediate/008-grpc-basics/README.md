@@ -87,6 +87,7 @@ Real-world next step (needs network access for modules): `go get google.golang.o
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (the .proto contract, protobuf encoding, the HTTP/2 wire format, call types, status codes, deadlines, gRPC vs REST), each with a drill
 - [gRPC core concepts](https://grpc.io/docs/what-is-grpc/core-concepts/)
 - [gRPC over HTTP/2 protocol spec](https://github.com/grpc/grpc/blob/master/doc/PROTOCOL-HTTP2.md)
 - [HTTP to gRPC status code mapping](https://github.com/grpc/grpc/blob/master/doc/http-grpc-status-mapping.md)

@@ -66,6 +66,7 @@ Done = `PASS`. A `FAIL: ...` message tells you which rule isn't enforced yet.
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (entities and relationships, keys, constraints, money and numeric types, snapshot prices), each with a drill
 - [PostgreSQL: constraints](https://www.postgresql.org/docs/current/ddl-constraints.html)
 
 ## Next

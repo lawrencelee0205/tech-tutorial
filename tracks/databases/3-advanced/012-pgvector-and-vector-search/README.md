@@ -75,6 +75,7 @@ docker compose exec db psql -U learn -d learn -c "SET search_path TO lesson, pub
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (vectors and distance metrics, exact search and recall, HNSW indexes, IVFFlat indexes, filtered vector search), each with a drill
 - [pgvector README (indexes, filtering, iterative scans)](https://github.com/pgvector/pgvector)
 - [HNSW paper (Malkov & Yashunin)](https://arxiv.org/abs/1603.09320)
 

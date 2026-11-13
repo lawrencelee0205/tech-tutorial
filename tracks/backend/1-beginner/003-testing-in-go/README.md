@@ -77,6 +77,7 @@ Done = `ok`. Then add your own table row that fails (try `"Crème brûlée"`), d
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (test files, table-driven tests, fakes, helpers, testdata and fuzzing, benchmarks and coverage), each with a drill
 - [Go wiki: table-driven tests](https://go.dev/wiki/TableDrivenTests)
 - [`testing` package docs](https://pkg.go.dev/testing)
 - [Go blog: the cover story](https://go.dev/blog/cover)

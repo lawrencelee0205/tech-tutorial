@@ -60,6 +60,7 @@ uv run pytest 2-intermediate/005-scikit-learn-models
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (the estimator API, pipelines, leakage, comparing models, choosing a model), each with a drill
 - [scikit-learn: common pitfalls (leakage)](https://scikit-learn.org/stable/common_pitfalls.html)
 - [Choosing the right estimator](https://scikit-learn.org/stable/machine_learning_map.html)
 

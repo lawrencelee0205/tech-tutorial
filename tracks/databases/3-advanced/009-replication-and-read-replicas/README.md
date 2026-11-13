@@ -78,6 +78,7 @@ docker compose exec replica psql -U learn -d learn     # terminal R
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (WAL and LSNs, physical and logical replication, sync and async commit, replication lag, read-your-writes, replication slots), each with a drill
 - [PostgreSQL: log-shipping standby servers / streaming replication](https://www.postgresql.org/docs/current/warm-standby.html)
 - [PostgreSQL: logical replication (column lists, row filters)](https://www.postgresql.org/docs/current/logical-replication.html)
 - [PostgreSQL: monitoring replication (pg_stat_replication)](https://www.postgresql.org/docs/current/monitoring-stats.html#MONITORING-PG-STAT-REPLICATION-VIEW)

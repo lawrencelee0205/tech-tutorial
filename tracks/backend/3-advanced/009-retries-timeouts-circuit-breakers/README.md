@@ -65,6 +65,7 @@ Done = `ok`. The tests take milliseconds because nothing really sleeps. Stuck fo
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (timeouts, safe retries, idempotency, backoff with jitter, retry budgets, circuit breakers and bulkheads, injectable time), each with a drill
 - [AWS Architecture Blog: Exponential backoff and jitter](https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/)
 - [Google SRE book: Handling overload](https://sre.google/sre-book/handling-overload/) and [Addressing cascading failures](https://sre.google/sre-book/addressing-cascading-failures/)
 - [Stripe: Idempotent requests](https://docs.stripe.com/api/idempotent_requests)

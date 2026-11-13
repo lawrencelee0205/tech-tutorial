@@ -66,6 +66,7 @@ uv run pytest 2-intermediate/006-embeddings
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (what an embedding is, cosine similarity, top-k and ANN search, embedding providers, chunking, hybrid search), each with a drill
 - [Embeddings (Claude docs)](https://platform.claude.com/docs/en/build-with-claude/embeddings)
 - [pgvector](https://github.com/pgvector/pgvector)
 

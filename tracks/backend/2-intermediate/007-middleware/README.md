@@ -68,6 +68,7 @@ Done = `ok`. Stuck for 10+ minutes? Look at `solution/`. Then try swapping `Logg
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (the middleware shape, chaining and ordering, context values and request IDs, wrapping ResponseWriter, panic recovery, timeouts), each with a drill
 - [`net/http` Handler docs](https://pkg.go.dev/net/http#Handler)
 - [`http.ResponseController`](https://pkg.go.dev/net/http#ResponseController)
 - [Alex Edwards: Making and using middleware](https://www.alexedwards.net/blog/making-and-using-middleware)

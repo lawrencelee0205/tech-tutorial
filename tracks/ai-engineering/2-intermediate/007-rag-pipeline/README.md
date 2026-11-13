@@ -63,6 +63,7 @@ uv run pytest 2-intermediate/007-rag-pipeline
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (chunking and indexing, retrieval, prompt layout and context budget, grounding and citations, untrusted retrieved text, measuring retrieval), each with a drill
 - [Contextual retrieval (Anthropic)](https://www.anthropic.com/news/contextual-retrieval)
 - [Citations](https://platform.claude.com/docs/en/build-with-claude/citations)
 

@@ -3,13 +3,24 @@ package exercise
 
 import (
 	"errors"
+	"fmt"
+	"sort"
+	"strings"
+	"sync"
+	"unicode"
 )
 
 // WordCount counts words case-insensitively. A word is a run of letters.
 // Hint: strings.ToLower, strings.FieldsFunc, unicode.IsLetter.
 func WordCount(text string) map[string]int {
-	// TODO
-	return nil
+	// Always return a non-nil map so callers can range over it or write to it.
+	// Empty text needs no special case: FieldsFunc returns no words.
+	counts := make(map[string]int)
+	isSeparator := func(r rune) bool { return !unicode.IsLetter(r) }
+	for _, w := range strings.FieldsFunc(strings.ToLower(text), isSeparator) {
+		counts[w]++
+	}
+	return counts
 }
 
 // WordFreq is one row of a TopN result.
@@ -21,8 +32,23 @@ type WordFreq struct {
 // TopN returns the n most frequent words, highest count first, ties by word ascending.
 // Hint: build a slice, then sort.Slice with a two-level comparison.
 func TopN(counts map[string]int, n int) []WordFreq {
-	// TODO
-	return nil
+	if n <= 0 {
+		return []WordFreq{} // a negative n would otherwise panic on freqs[:n]
+	}
+	freqs := make([]WordFreq, 0, len(counts))
+	for w, c := range counts {
+		freqs = append(freqs, WordFreq{Word: w, Count: c})
+	}
+	sort.Slice(freqs, func(i, j int) bool {
+		if freqs[i].Count != freqs[j].Count {
+			return freqs[i].Count > freqs[j].Count
+		}
+		return freqs[i].Word < freqs[j].Word
+	})
+	if n < len(freqs) {
+		freqs = freqs[:n]
+	}
+	return freqs
 }
 
 // Sentinel errors: callers check them with errors.Is.
@@ -42,25 +68,39 @@ type UserStore interface {
 	Put(u User) error
 }
 
+// Compile-time check that *MemoryStore satisfies UserStore.
+var _ UserStore = (*MemoryStore)(nil)
+
 // MemoryStore is a UserStore that is safe for concurrent use.
-// TODO: add a sync.RWMutex and a map[int]User.
 type MemoryStore struct {
+	mu    sync.RWMutex
+	users map[int]User
 }
 
 func NewMemoryStore() *MemoryStore {
-	// TODO: initialize the map (a nil map panics on write).
-	return &MemoryStore{}
+	// A nil map panics on write, so initialize it here.
+	return &MemoryStore{users: make(map[int]User)}
 }
 
 // Get returns an error wrapping ErrNotFound for an unknown id.
-// Hint: fmt.Errorf("user %d: %w", id, ErrNotFound)
 func (s *MemoryStore) Get(id int) (User, error) {
-	// TODO: read-lock, look up, wrap ErrNotFound if missing.
-	return User{}, nil
+	s.mu.RLock()
+	defer s.mu.RUnlock()
+	u, ok := s.users[id]
+	if !ok {
+		return User{}, fmt.Errorf("user %d: %w", id, ErrNotFound)
+	}
+	return u, nil
 }
 
 // Put stores u, or returns an error wrapping ErrInvalid if the email is empty.
 func (s *MemoryStore) Put(u User) error {
-	// TODO: validate, then write-lock and store.
+	// Validate before locking: no need to hold the lock for work that doesn't touch the map.
+	if strings.TrimSpace(u.Email) == "" {
+		return fmt.Errorf("user %d: empty email: %w", u.ID, ErrInvalid)
+	}
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	s.users[u.ID] = u
 	return nil
 }

@@ -30,6 +30,9 @@ type WordFreq struct {
 
 // TopN returns the n most frequent words, highest count first, ties by word ascending.
 func TopN(counts map[string]int, n int) []WordFreq {
+	if n <= 0 {
+		return []WordFreq{} // a negative n would otherwise panic on freqs[:n]
+	}
 	freqs := make([]WordFreq, 0, len(counts))
 	for w, c := range counts {
 		freqs = append(freqs, WordFreq{Word: w, Count: c})

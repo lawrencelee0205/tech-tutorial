@@ -25,6 +25,9 @@ func TestTopN(t *testing.T) {
 	if len(TopN(counts, 10)) != 4 {
 		t.Fatal("TopN with n > len should return everything")
 	}
+	if got := TopN(counts, -1); len(got) != 0 {
+		t.Fatalf("TopN with n < 0 = %v, want empty", got)
+	}
 }
 
 func TestMemoryStoreImplementsUserStore(t *testing.T) {

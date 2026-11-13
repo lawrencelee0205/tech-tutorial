@@ -58,6 +58,7 @@ Work through `exercise/worksheet.md` using the 8-step structure from lesson 009,
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (idempotency keys, payment state machines, the double-entry ledger, exactly-once from at-least-once, reconciliation, consistency and durability), each with a drill
 - [Stripe: Designing robust and predictable APIs with idempotency](https://stripe.com/blog/idempotency)
 - [Modern Treasury: Accounting for developers](https://www.moderntreasury.com/journal/accounting-for-developers-part-i)
 

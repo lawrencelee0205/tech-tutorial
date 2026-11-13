@@ -67,6 +67,7 @@ Then try it by hand (two terminals, `docker compose exec db psql -U learn -d lea
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (row versions and HOT updates, snapshots and visibility, VACUUM and freezing, the xmin horizon, WAL and full-page writes, where to look), each with a drill
 - [PostgreSQL: MVCC introduction](https://www.postgresql.org/docs/current/mvcc-intro.html)
 - [PostgreSQL: routine vacuuming (incl. wraparound)](https://www.postgresql.org/docs/current/routine-vacuuming.html)
 - [PostgreSQL: WAL internals](https://www.postgresql.org/docs/current/wal-internals.html)

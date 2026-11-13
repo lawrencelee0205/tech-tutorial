@@ -68,6 +68,7 @@ Done = `ok`. Stuck for 10+ minutes? Look at `solution/`. Bonus: write the `main`
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (signals, `http.Server.Shutdown`, liveness vs readiness, the shutdown sequence, rolling deploys), each with a drill
 - [`http.Server.Shutdown`](https://pkg.go.dev/net/http#Server.Shutdown)
 - [Kubernetes: pod termination](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#pod-termination)
 - [Kubernetes: liveness, readiness and startup probes](https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/)

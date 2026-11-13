@@ -50,6 +50,7 @@ Fill in `exercise/worksheet.md`, then compare with `solution/worksheet.md`.
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (algorithms, what and where to limit, distributed limits, telling the client), each with a drill
 - [Stripe: Scaling your API with rate limiters](https://stripe.com/blog/rate-limiters)
 - [Cloudflare: How we built rate limiting capable of scaling to millions of domains](https://blog.cloudflare.com/counting-things-a-lot-of-different-things/)
 

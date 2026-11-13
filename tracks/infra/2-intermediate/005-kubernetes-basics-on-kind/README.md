@@ -88,6 +88,7 @@ Done = `PASS`. With `kubectl` and a running cluster, `check.sh` also does a serv
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (Deployments and rollouts, Services and labels, probes, resources and QoS, kubectl workflow), each with a drill
 - [Kubernetes concepts: Workloads](https://kubernetes.io/docs/concepts/workloads/)
 - [Configure liveness, readiness and startup probes](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/)
 - [kind quick start](https://kind.sigs.k8s.io/docs/user/quick-start/)

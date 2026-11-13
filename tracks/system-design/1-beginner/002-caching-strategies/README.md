@@ -49,6 +49,7 @@ Fill in `exercise/worksheet.md`, then compare with `solution/worksheet.md`.
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (skew and the working set, effective latency, caching patterns, invalidation, failure modes, cache layers), each with a drill
 - [AWS: caching best practices](https://aws.amazon.com/caching/best-practices/)
 - [Scaling Memcache at Facebook (paper)](https://www.usenix.org/system/files/conference/nsdi13/nsdi13-final170_update.pdf)
 

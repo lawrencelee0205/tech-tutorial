@@ -66,6 +66,7 @@ uv run pytest 1-beginner/002-tokens-context-and-cost
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (tokens and counting, price, the context window, the stateless trap, trimming history), each with a drill
 - [Token counting](https://platform.claude.com/docs/en/build-with-claude/token-counting)
 - [Pricing](https://platform.claude.com/docs/en/about-claude/pricing)
 

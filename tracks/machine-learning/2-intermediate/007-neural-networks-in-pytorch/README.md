@@ -71,6 +71,7 @@ Bonus: delete `optimizer.zero_grad()` and rerun. Then try `hidden=2`.
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (tensors, autograd, nn.Module, hidden layers, the training loop, logits, cross-entropy and Adam), each with a drill
 - [PyTorch: learn the basics](https://pytorch.org/tutorials/beginner/basics/intro.html)
 - [3Blue1Brown: neural networks (videos)](https://www.3blue1brown.com/topics/neural-networks)
 

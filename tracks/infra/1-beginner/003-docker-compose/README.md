@@ -79,6 +79,7 @@ Done = `PASS`. The check validates the file structurally, so it runs without a D
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (networking, keys and interpolation, healthchecks, volumes, secrets, everyday commands), each with a drill
 - [Compose file reference](https://docs.docker.com/reference/compose-file/)
 - [Control startup order](https://docs.docker.com/compose/how-tos/startup-order/)
 

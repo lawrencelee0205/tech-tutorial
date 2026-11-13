@@ -81,6 +81,7 @@ Done = `PASS`.
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (the HPA loop, requests and utilisation, target headroom, scaling behaviour, picking the signal, queue-based scaling, bounds and node autoscaling), each with a drill
 - [Kubernetes: Horizontal Pod Autoscaling (algorithm details)](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/#algorithm-details)
 - [KEDA scalers](https://keda.sh/docs/latest/scalers/)
 - [Karpenter](https://karpenter.sh/)

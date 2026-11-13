@@ -60,6 +60,7 @@ Fill in `exercise/worksheet.md`, then compare with `solution/worksheet.md`.
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (why async, delivery semantics, idempotent consumers, retries and the DLQ, backpressure, the outbox pattern, ordering), each with a drill
 - [microservices.io: Transactional outbox](https://microservices.io/patterns/data/transactional-outbox.html)
 - [AWS SQS: dead-letter queues](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html)
 

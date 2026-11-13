@@ -56,6 +56,7 @@ uv run pytest 2-intermediate/006-feature-engineering
 </details>
 
 ## Go deeper (optional)
+- [DEEP-DIVE.md](DEEP-DIVE.md): one extra section per concept above (fit on train and transform everything, missing values, categories and unseen values, text features, timestamps, target leakage), each with a drill
 - [scikit-learn: preprocessing data](https://scikit-learn.org/stable/modules/preprocessing.html)
 - [scikit-learn: ColumnTransformer for heterogeneous data](https://scikit-learn.org/stable/modules/compose.html#columntransformer-for-heterogeneous-data)
 - [Kaggle: data leakage](https://www.kaggle.com/code/alexisbcook/data-leakage)
