@@ -1,0 +1,48 @@
+# Landing zone for "Orderly", an EU SaaS. See the requirements in ../README.md (Hands-on).
+
+organization: orderly
+data_jurisdiction: EU          # requirement 1: customer data stays in the EU
+
+regions:
+  aws:
+    primary: eu-central-1      # Frankfurt
+    dr: eu-west-1              # Ireland: different region, same jurisdiction
+  gcp:
+    primary: europe-west3      # Frankfurt: close to the AWS primary (low cross-cloud latency)
+    dr: europe-west1           # Belgium
+
+# One account (AWS) / project (GCP) per environment: the blast-radius and billing boundary.
+environments:
+  - name: prod
+    aws_account: orderly-prod
+    gcp_project: orderly-prod
+    monthly_budget_usd: 4000
+    zones:                     # requirement 3: prod survives losing one zone
+      aws: [eu-central-1a, eu-central-1b, eu-central-1c]
+      gcp: [europe-west3-a, europe-west3-b]
+  - name: staging
+    aws_account: orderly-staging
+    gcp_project: orderly-staging
+    monthly_budget_usd: 600
+    zones:
+      aws: [eu-central-1a]
+      gcp: [europe-west3-a]
+  - name: dev
+    aws_account: orderly-dev
+    gcp_project: orderly-dev
+    monthly_budget_usd: 300
+    zones:
+      aws: [eu-central-1a]
+      gcp: [europe-west3-a]
+
+# Shared accounts/projects that no application runs in.
+shared:
+  - name: log-archive          # requirement 4: audit logs land where app admins can't delete them
+    aws_account: orderly-log-archive
+    gcp_project: orderly-log-archive
+  - name: security
+    aws_account: orderly-security
+    gcp_project: orderly-security
+
+# Requirement 5: every resource says who owns it and what it costs.
+required_tags: [team, service, env, cost-center]

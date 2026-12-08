@@ -1,0 +1,37 @@
+# Local cloud emulators for the cloud track. No account, no bill, nothing leaves your machine.
+#
+#   docker compose -f emulators/compose.yaml up -d      # start
+#   docker compose -f emulators/compose.yaml down       # stop (emulators keep no data)
+#
+# Then point your tools at them:
+#   source emulators/env.sh
+#
+# Why these and not LocalStack: since 2026.03 LocalStack requires an account and auth token
+# even for the free tier. moto, fake-gcs-server and Google's own emulators need none.
+
+services:
+  # AWS: one endpoint for S3, SQS, SNS, DynamoDB, IAM, STS, KMS, Secrets Manager, ...
+  # https://docs.getmoto.org/en/latest/docs/server_mode.html
+  aws:
+    image: motoserver/moto:5.2.6
+    ports: ["127.0.0.1:5000:5000"]
+    environment:
+      MOTO_PORT: "5000"
+
+  # GCP Cloud Storage (JSON API). https://github.com/fsouza/fake-gcs-server
+  gcs:
+    image: fsouza/fake-gcs-server:1.56.1
+    command: ["-scheme", "http", "-port", "4443", "-external-url", "http://localhost:4443", "-backend", "memory"]
+    ports: ["127.0.0.1:4443:4443"]
+
+  # GCP Pub/Sub and Firestore, from Google's official emulator image.
+  # https://cloud.google.com/pubsub/docs/emulator
+  pubsub:
+    image: gcr.io/google.com/cloudsdktool/google-cloud-cli:594.0.1-emulators
+    command: ["gcloud", "beta", "emulators", "pubsub", "start", "--host-port=0.0.0.0:8085", "--project=tutorial-local"]
+    ports: ["127.0.0.1:8085:8085"]
+
+  firestore:
+    image: gcr.io/google.com/cloudsdktool/google-cloud-cli:594.0.1-emulators
+    command: ["gcloud", "emulators", "firestore", "start", "--host-port=0.0.0.0:8086", "--project=tutorial-local"]
+    ports: ["127.0.0.1:8086:8086"]

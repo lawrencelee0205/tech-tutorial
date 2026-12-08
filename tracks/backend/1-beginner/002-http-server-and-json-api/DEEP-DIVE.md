@@ -35,7 +35,7 @@ func (f HandlerFunc) ServeHTTP(w ResponseWriter, r *Request) { f(w, r) }
 `mux.HandleFunc(pattern, fn)` is shorthand for `mux.Handle(pattern, http.HandlerFunc(fn))`.
 
 ### Go 1.22 patterns
-The pattern syntax is `[METHOD ][HOST]/[PATH]`. This module says `go 1.23` in `go.mod`, so the new behaviour is on. (Modules declaring an older `go` version, or `GODEBUG=httpmuxgo121=1`, get the old mux.)
+The pattern syntax is `[METHOD ][HOST]/[PATH]`. This module says `go 1.24` in `go.mod`, so the new behaviour is on. (Modules declaring an older `go` version, or `GODEBUG=httpmuxgo121=1`, get the old mux.)
 
 | Pattern | Matches | Doesn't match |
 |---|---|---|

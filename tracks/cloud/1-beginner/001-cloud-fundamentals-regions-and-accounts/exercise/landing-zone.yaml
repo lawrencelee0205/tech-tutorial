@@ -1,0 +1,27 @@
+# Landing zone for "Orderly", an EU SaaS. See the requirements in ../README.md (Hands-on).
+# Region and zone names must exist in ../data/regions.json. Fill in every TODO.
+
+organization: orderly
+data_jurisdiction: EU
+
+regions:
+  aws:
+    primary: eu-west-2         # TODO: is London in the EU?
+    dr: eu-west-2              # TODO: a DR region must be a *different* region
+  gcp:
+    primary: TODO
+    dr: TODO
+
+environments:
+  - name: prod
+    aws_account: orderly       # TODO: one account per environment
+    gcp_project: orderly       # TODO: one project per environment
+    monthly_budget_usd: 4000
+    zones:
+      aws: [eu-west-2a]        # TODO: prod must survive a zone outage
+      gcp: [TODO]
+  # TODO: add staging and dev (their own account/project, budget and at least one zone each)
+
+# TODO: add a `shared` list with a log-archive account/project (and a security one if you like)
+
+# TODO: required_tags: at least team, service, env, cost-center

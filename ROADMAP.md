@@ -1,6 +1,6 @@
 # Roadmap
 
-All 84 lessons, easy → hard. To extend a track, ask Claude to write lesson 013+ using [templates/lesson.md](templates/lesson.md) and add it here and in PROGRESS.md.
+All 96 lessons, easy → hard. To extend a track, ask Claude to write the next numbered lesson using [templates/lesson.md](templates/lesson.md) and add it here and in PROGRESS.md.
 
 ## AI engineering (Python)
 
@@ -117,6 +117,15 @@ All 84 lessons, easy → hard. To extend a track, ask Claude to write lesson 013
 - [011 · Distributed Tracing with OTel](tracks/backend/3-advanced/011-distributed-tracing-with-otel/)
 - [012 · Graceful Shutdown and Deploys](tracks/backend/3-advanced/012-graceful-shutdown-and-deploys/)
 
+**Auth and security** (after the core track; follows roadmap.sh/backend)
+
+- [013 · Password Hashing](tracks/backend/2-intermediate/013-password-hashing/)
+- [014 · Sessions, Cookies and Basic Auth](tracks/backend/2-intermediate/014-sessions-cookies-and-basic-auth/)
+- [015 · Token Auth and JWT](tracks/backend/2-intermediate/015-token-auth-and-jwt/)
+- [016 · Authorization: RBAC and Ownership](tracks/backend/2-intermediate/016-authorization-rbac-and-ownership/)
+- [017 · OAuth 2.0 and OpenID Connect](tracks/backend/3-advanced/017-oauth2-and-openid-connect/)
+- [018 · Web Security: HTTPS, CORS, CSP and OWASP](tracks/backend/3-advanced/018-web-security-https-cors-csp-owasp/)
+
 ## System design (Markdown)
 
 **Beginner**
@@ -139,6 +148,15 @@ All 84 lessons, easy → hard. To extend a track, ask Claude to write lesson 013
 - [010 · Design a News Feed](tracks/system-design/3-advanced/010-design-a-news-feed/)
 - [011 · Design a Payments System](tracks/system-design/3-advanced/011-design-a-payments-system/)
 - [012 · Designing Systems with LLMs](tracks/system-design/3-advanced/012-designing-systems-with-llms/)
+
+**Architecture patterns** (after the core track; follows roadmap.sh/system-design)
+
+- [013 · Choosing a Data Store: SQL vs NoSQL](tracks/system-design/2-intermediate/013-choosing-a-data-store/)
+- [014 · API Styles: REST, RPC, GraphQL and Gateways](tracks/system-design/2-intermediate/014-api-styles-rest-rpc-graphql-and-gateways/)
+- [015 · Event-Driven Architecture](tracks/system-design/3-advanced/015-event-driven-architecture/)
+- [016 · Event Sourcing, CQRS and Materialized Views](tracks/system-design/3-advanced/016-event-sourcing-cqrs-and-materialized-views/)
+- [017 · Monoliths, Microservices and Migration](tracks/system-design/3-advanced/017-monoliths-microservices-and-migration/)
+- [018 · Resilience and Performance Antipatterns](tracks/system-design/3-advanced/018-resilience-and-performance-antipatterns/)
 
 ## Frontend (TypeScript)
 

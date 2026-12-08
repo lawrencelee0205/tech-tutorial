@@ -60,4 +60,4 @@ Work through `exercise/worksheet.md` using the 8-step structure from lesson 009,
 - [Anthropic: Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)
 
 ## Next
-→ That's the end of the system design track. Revisit the [track overview](../../README.md), then redo the 009–012 worksheets from a blank page in a month: if your requirements and trade-offs come faster, it's working.
+→ [013 · Choosing a data store: SQL vs NoSQL](../../2-intermediate/013-choosing-a-data-store/): the architecture patterns part of the track starts here.

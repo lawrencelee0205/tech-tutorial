@@ -1,6 +1,6 @@
 # System design track
 
-**Goal:** reason about systems as a whole: estimate load, pick the right building blocks, and explain the trade-offs.
+**Goal:** reason about systems as a whole: estimate load, pick the right building blocks, and explain the trade-offs. Lessons 013–018 then cover the architecture patterns from [roadmap.sh/system-design](https://roadmap.sh/system-design): data stores, API styles, event-driven systems, CQRS, microservices and resilience.
 
 This is the most AI-resistant skill in the repo. Design is about requirements, constraints and trade-offs that only exist in your context.
 

@@ -55,7 +55,7 @@ If 10× more input costs ~100× more time, you are looking at O(n²), which is e
 For code that is called from many goroutines at once (a cache, a pool, a lock), `b.RunParallel(func(pb *testing.PB) { for pb.Next() { ... } })` measures throughput under contention.
 
 ### Dead-code elimination and sinks
-If a result is unused, the compiler may inline the call and delete it. Assigning to a package-level variable (`sinkString`) makes the result observable, so the work stays. Go 1.24 adds `for b.Loop() { ... }`, which handles this and the timer for you, but this module targets Go 1.23, so stick to `for i := 0; i < b.N; i++`.
+If a result is unused, the compiler may inline the call and delete it. Assigning to a package-level variable (`sinkString`) makes the result observable, so the work stays. Go 1.24 adds `for b.Loop() { ... }`, which handles this and the timer for you, and this module targets Go 1.24, so you can use it. The lesson keeps `for i := 0; i < b.N; i++` because most existing benchmarks you will read use it.
 
 ### One run proves nothing: `benchstat`
 Benchmark times vary run to run (CPU frequency scaling, other processes, GC timing). Collect several runs of each version and let [`benchstat`](https://pkg.go.dev/golang.org/x/perf/cmd/benchstat) compare them:

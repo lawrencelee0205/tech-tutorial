@@ -1,0 +1,27 @@
+{
+  "_note": "A subset of real regions, Dec 2026. jurisdiction = where the data legally sits. Check the provider's current list before real use.",
+  "aws": {
+    "us-east-1":    {"city": "N. Virginia", "jurisdiction": "US", "zones": ["us-east-1a", "us-east-1b", "us-east-1c", "us-east-1d", "us-east-1e", "us-east-1f"]},
+    "us-west-2":    {"city": "Oregon",      "jurisdiction": "US", "zones": ["us-west-2a", "us-west-2b", "us-west-2c", "us-west-2d"]},
+    "eu-west-1":    {"city": "Ireland",     "jurisdiction": "EU", "zones": ["eu-west-1a", "eu-west-1b", "eu-west-1c"]},
+    "eu-west-2":    {"city": "London",      "jurisdiction": "UK", "zones": ["eu-west-2a", "eu-west-2b", "eu-west-2c"]},
+    "eu-west-3":    {"city": "Paris",       "jurisdiction": "EU", "zones": ["eu-west-3a", "eu-west-3b", "eu-west-3c"]},
+    "eu-central-1": {"city": "Frankfurt",   "jurisdiction": "EU", "zones": ["eu-central-1a", "eu-central-1b", "eu-central-1c"]},
+    "eu-central-2": {"city": "Zurich",      "jurisdiction": "CH", "zones": ["eu-central-2a", "eu-central-2b", "eu-central-2c"]},
+    "eu-north-1":   {"city": "Stockholm",   "jurisdiction": "EU", "zones": ["eu-north-1a", "eu-north-1b", "eu-north-1c"]},
+    "eu-south-1":   {"city": "Milan",       "jurisdiction": "EU", "zones": ["eu-south-1a", "eu-south-1b", "eu-south-1c"]},
+    "ap-southeast-1": {"city": "Singapore", "jurisdiction": "SG", "zones": ["ap-southeast-1a", "ap-southeast-1b", "ap-southeast-1c"]}
+  },
+  "gcp": {
+    "us-central1":       {"city": "Iowa",          "jurisdiction": "US", "zones": ["us-central1-a", "us-central1-b", "us-central1-c", "us-central1-f"]},
+    "us-east1":          {"city": "South Carolina", "jurisdiction": "US", "zones": ["us-east1-b", "us-east1-c", "us-east1-d"]},
+    "europe-west1":      {"city": "Belgium",       "jurisdiction": "EU", "zones": ["europe-west1-b", "europe-west1-c", "europe-west1-d"]},
+    "europe-west2":      {"city": "London",        "jurisdiction": "UK", "zones": ["europe-west2-a", "europe-west2-b", "europe-west2-c"]},
+    "europe-west3":      {"city": "Frankfurt",     "jurisdiction": "EU", "zones": ["europe-west3-a", "europe-west3-b", "europe-west3-c"]},
+    "europe-west4":      {"city": "Netherlands",   "jurisdiction": "EU", "zones": ["europe-west4-a", "europe-west4-b", "europe-west4-c"]},
+    "europe-west6":      {"city": "Zurich",        "jurisdiction": "CH", "zones": ["europe-west6-a", "europe-west6-b", "europe-west6-c"]},
+    "europe-west9":      {"city": "Paris",         "jurisdiction": "EU", "zones": ["europe-west9-a", "europe-west9-b", "europe-west9-c"]},
+    "europe-north1":     {"city": "Finland",       "jurisdiction": "EU", "zones": ["europe-north1-a", "europe-north1-b", "europe-north1-c"]},
+    "asia-southeast1":   {"city": "Singapore",     "jurisdiction": "SG", "zones": ["asia-southeast1-a", "asia-southeast1-b", "asia-southeast1-c"]}
+  }
+}

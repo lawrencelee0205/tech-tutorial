@@ -285,7 +285,7 @@ Keep the injected surface small. A function field is often enough and needs no i
 - **Fakes must be concurrency-safe if the code under test is.** The test file's `fakeClock` has no lock. That's fine while no test calls `Advance` concurrently with the breaker, and a data race the moment one does.
 - **Read the clock once per decision.** Calling `now()` twice in one function can see two different times and make inconsistent decisions; take `t := b.now()` and reuse it.
 - **Monotonic time.** `time.Now()` includes a monotonic reading, so `Sub` between two real `time.Now()` values is immune to wall-clock jumps (NTP corrections). Fake times built with `time.Unix` have no monotonic reading, which is fine for tests but is a reason to never build production deadlines from parsed wall-clock times.
-- **Newer Go:** Go 1.25 added `testing/synctest`, which runs a test in a "bubble" with a fake clock so even `time.Sleep` and timers advance instantly. This module targets Go 1.23, so it's outside this lesson.
+- **Newer Go:** Go 1.25 added `testing/synctest`, which runs a test in a "bubble" with a fake clock so even `time.Sleep` and timers advance instantly. This module targets Go 1.24, so it's outside this lesson.
 
 **Drill:** first add a test where one goroutine calls `clk.Advance(time.Millisecond)` in a loop while 20 others call `b.Do` with an `fn` that returns `errDown`, on a breaker built with `clk.Now` and `NewBreaker(1, time.Millisecond, …)`. Run it with `go test -race` and read the report: `Advance` writes `c.t` while `Now`, called inside `Allow` and `trip`, reads it. Then add a `sync.Mutex` to `fakeClock`, lock it in both `Now` and `Advance`, and confirm the race report is gone.
 

@@ -1,0 +1,4 @@
+# Only for the "run it locally" / "try it for real" steps. check.sh needs none of these.
+boto3>=1.35
+google-cloud-storage>=2.18
+google-cloud-pubsub>=2.25

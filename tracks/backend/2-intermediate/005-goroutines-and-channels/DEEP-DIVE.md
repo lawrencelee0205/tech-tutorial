@@ -152,7 +152,7 @@ The Go memory model guarantees that everything a goroutine did before `wg.Done()
 - **Don't copy a `WaitGroup`.** Pass `*sync.WaitGroup`, or keep it as a field of a struct you only use by pointer (like `*Group`). `go vet` flags copies.
 - **A negative counter panics.** Calling `Done` more times than `Add` is a bug that shows up as `sync: negative WaitGroup counter`.
 - **`WaitGroup` carries no errors.** For "wait and give me the first error", use `errgroup` (section 4).
-- **Newer helper.** Go 1.25 added `wg.Go(func())`, which does the `Add`/`Done` bookkeeping for you. This module declares `go 1.23`, so stick to `Add`/`Done` here.
+- **Newer helper.** Go 1.25 added `wg.Go(func())`, which does the `Add`/`Done` bookkeeping for you. This module declares `go 1.24`, so stick to `Add`/`Done` here.
 
 **Drill:** in your `Group.Go`, move `g.wg.Add(1)` from before the `go` statement to the first line *inside* the goroutine. Run `go test -race -count=200 -run TestGroupWaitsForAll ./2-intermediate/005-goroutines-and-channels/exercise/`. It should fail at least sometimes with "tasks finished before Wait returned" (and the race detector may also complain). Explain the interleaving that causes it, then move `Add` back.
 
@@ -289,7 +289,7 @@ for i := 0; i < 3; i++ {
 The fix was to make a copy per iteration (`i := i`) or pass the value as an argument (`go func(i int) { ... }(i)`). You'll see both in older code, and the argument style in `solution/` `Merge` still works fine today.
 
 ### What changed
-Since Go 1.22, each iteration of a `for` loop (both three-clause and `range`) gets a fresh variable. Capturing it in a closure or taking its address (`&v`) is now safe. The new semantics apply based on the `go` line in `go.mod`: modules declaring `go 1.22` or later get them. This module says `go 1.23`, so the lesson code relies on it.
+Since Go 1.22, each iteration of a `for` loop (both three-clause and `range`) gets a fresh variable. Capturing it in a closure or taking its address (`&v`) is now safe. The new semantics apply based on the `go` line in `go.mod`: modules declaring `go 1.22` or later get them. This module says `go 1.24`, so the lesson code relies on it.
 
 ```go
 for i, id := range ids {

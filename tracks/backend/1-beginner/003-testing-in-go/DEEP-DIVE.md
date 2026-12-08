@@ -106,7 +106,7 @@ for _, tt := range tests {
 
 How it behaves:
 - `t.Parallel()` pauses the subtest. All paused subtests resume together once the parent's function body has returned, and run alongside each other (up to `-parallel`, which defaults to `GOMAXPROCS`).
-- Since Go 1.22, each loop iteration has its own `tt`, so the old `tt := tt` line is no longer needed. This module is on Go 1.23.
+- Since Go 1.22, each loop iteration has its own `tt`, so the old `tt := tt` line is no longer needed. This module is on Go 1.24.
 - Parallel subtests must not share mutable state. Pure functions like `Slugify` are perfect; anything with a shared fake is not (see section 3).
 
 ### Good failure messages
@@ -321,7 +321,7 @@ BenchmarkSlugify-8   5000000   250 ns/op   64 B/op   2 allocs/op
 - **Exclude setup:** do expensive setup first, then call `b.ResetTimer()` before the loop.
 - **Keep the result alive:** if the compiler can prove a result is unused, it may optimise the call away. Assign it to a package-level variable (`sink = Slugify(...)`) to be safe.
 - **Compare properly:** one run is noise. Run `-count=10` before and after a change and compare with the `benchstat` tool (`golang.org/x/perf/cmd/benchstat`).
-- Go 1.24 added `b.Loop()` as a better loop form. This module targets Go 1.23, so stick to `b.N` here.
+- Go 1.24 added `b.Loop()` as a better loop form, and this module targets Go 1.24, so you can use it. The lesson sticks to `b.N` because most existing benchmarks you will read use it.
 
 Allocation counts are often more useful than nanoseconds for backend code: fewer allocations means less GC work across thousands of requests. In `Slugify`, `strings.ToLower` allocates a new string whenever the input has uppercase letters, and a `strings.Builder` that grows several times allocates each time. `b.Grow(len(s))` up front avoids the regrowth.
 

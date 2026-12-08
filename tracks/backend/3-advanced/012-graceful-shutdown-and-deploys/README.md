@@ -74,4 +74,4 @@ Done = `ok`. Stuck for 10+ minutes? Look at `solution/`. Bonus: write the `main`
 - [Kubernetes: liveness, readiness and startup probes](https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/)
 
 ## Next
-→ That's the end of the backend track. Revisit the lessons whose "Check yourself" questions still feel shaky, then build something end to end: a small service that uses every lesson (JSON API, middleware, structured logs with trace IDs, retries with a circuit breaker, profiling, graceful shutdown).
+→ [013 · Password Hashing](../../2-intermediate/013-password-hashing/): the auth and security part of the track starts here.
